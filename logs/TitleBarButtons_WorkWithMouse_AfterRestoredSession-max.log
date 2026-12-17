@@ -1,0 +1,28 @@
+2026-12-17 10:02:32.314 [INFO] Открыт файл C:\Users\runneradmin\AppData\Local\Temp\mdv-ui-4f90d991\all-features.md (UTF-8, 1973 байт)
+2026-12-17 10:02:32.560 [INFO] Открыт файл C:\Users\runneradmin\AppData\Local\Temp\mdv-ui-4f90d991\headings.md (UTF-8, 262 байт)
+2026-12-17 10:02:32.714 [INFO] Открыт файл C:\Users\runneradmin\AppData\Local\Temp\mdv-ui-4f90d991\links.md (UTF-8, 135 байт)
+2026-12-17 10:02:32.736 [INFO] Запуск: открыто вкладок 3
+2026-12-17 10:02:32.741 [INFO] Среда: Windows 10.0.26100.0, WebView2 158.0.4370.61, масштаб экрана 100 %, экран 1920x1080, мониторов (виртуальный экран) 1920x1080, окно Maximized, тема светлая
+2026-12-17 10:02:35.751 [INFO] Проверка окон (через 3 с после запуска). Главное окно: 0xB0252 класс «HwndWrapper[MDViewer;;73bb8aaa-e8e4-4092-af23-eea6973c6c5e]» текст «all-features.md — MD Viewer» процесс MDViewer (8608) [-8,-8 — 1928,1040] стиль 0x17CF0000 доп.0x00040100 видимо True
+  на переднем плане: MD Viewer
+  окна поверх MD Viewer в верхней полосе:
+    (нет)
+  кнопка «Закрыть» (1897,15): 0xB0252 класс «HwndWrapper[MDViewer;;73bb8aaa-e8e4-4092-af23-eea6973c6c5e]» текст «all-features.md — MD Viewer» процесс MDViewer (8608) [-8,-8 — 1928,1040] стиль 0x17CF0000 доп.0x00040100 видимо True; верхнее окно наше главное; NCHITTEST 20
+  кнопка «Свернуть» (1805,15): 0xB0252 класс «HwndWrapper[MDViewer;;73bb8aaa-e8e4-4092-af23-eea6973c6c5e]» текст «all-features.md — MD Viewer» процесс MDViewer (8608) [-8,-8 — 1928,1040] стиль 0x17CF0000 доп.0x00040100 видимо True; верхнее окно наше главное; NCHITTEST 2
+  заголовок (960,15): 0xB0252 класс «HwndWrapper[MDViewer;;73bb8aaa-e8e4-4092-af23-eea6973c6c5e]» текст «all-features.md — MD Viewer» процесс MDViewer (8608) [-8,-8 — 1928,1040] стиль 0x17CF0000 доп.0x00040100 видимо True; верхнее окно наше главное; NCHITTEST 2
+  меню «Файл» (30,43): 0xB0252 класс «HwndWrapper[MDViewer;;73bb8aaa-e8e4-4092-af23-eea6973c6c5e]» текст «all-features.md — MD Viewer» процесс MDViewer (8608) [-8,-8 — 1928,1040] стиль 0x17CF0000 доп.0x00040100 видимо True; верхнее окно наше главное; NCHITTEST 1
+  панель инструментов (300,73): 0xB0252 класс «HwndWrapper[MDViewer;;73bb8aaa-e8e4-4092-af23-eea6973c6c5e]» текст «all-features.md — MD Viewer» процесс MDViewer (8608) [-8,-8 — 1928,1040] стиль 0x17CF0000 доп.0x00040100 видимо True; верхнее окно наше главное; NCHITTEST 1
+  окно процесса: 0xB0252 класс «HwndWrapper[MDViewer;;73bb8aaa-e8e4-4092-af23-eea6973c6c5e]» текст «all-features.md — MD Viewer» процесс MDViewer (8608) [-8,-8 — 1928,1040] стиль 0x17CF0000 доп.0x00040100 видимо True
+  дочернее: 0x110094 класс «Static» текст «» процесс MDViewer (8608) [0,116 — 1920,1008] стиль 0x52000000 доп.0x00000020 видимо True
+  дочернее: 0xD021E класс «Chrome_WidgetWin_0» текст «» процесс MDViewer (8608) [0,116 — 1920,1008] стиль 0x56010000 доп.0x00000000 видимо True
+  дочернее: 0xC0244 класс «Chrome_WidgetWin_1» текст «MD Viewer» процесс msedgewebview2 (2504) [0,116 — 1920,1008] стиль 0x56000000 доп.0x00200000 видимо True
+  дочернее: 0xC025E класс «Chrome_RenderWidgetHostHWND» текст «Chrome Legacy Window» процесс msedgewebview2 (2504) [0,116 — 1920,1008] стиль 0x56300000 доп.0x00000020 видимо True
+  дочернее: 0x10025C класс «Intermediate D3D Window» текст «» процесс msedgewebview2 (7244) [0,116 — 1920,1008] стиль 0x5C000000 доп.0x00280024 видимо True
+  дочернее: 0xC0258 класс «Static» текст «» процесс MDViewer (8608) [0,116 — 0,116] стиль 0x42000000 доп.0x00000020 видимо False
+  дочернее: 0xA0186 класс «Chrome_WidgetWin_0» текст «» процесс MDViewer (8608) [0,116 — 1920,1008] стиль 0x46010000 доп.0x00000000 видимо False
+  дочернее: 0xC0222 класс «Chrome_WidgetWin_1» текст «MD Viewer» процесс msedgewebview2 (2504) [0,116 — 1920,1008] стиль 0x46000000 доп.0x00200000 видимо False
+  дочернее: 0xB023E класс «Intermediate D3D Window» текст «» процесс msedgewebview2 (7244) [0,116 — 1920,1008] стиль 0x5C000000 доп.0x00280024 видимо False
+  дочернее: 0xB0228 класс «Static» текст «» процесс MDViewer (8608) [0,116 — 0,116] стиль 0x42000000 доп.0x00000020 видимо False
+  дочернее: 0xB0250 класс «Chrome_WidgetWin_0» текст «» процесс MDViewer (8608) [0,116 — 0,116] стиль 0x46010000 доп.0x00000000 видимо False
+  дочернее: 0x12009A класс «Chrome_WidgetWin_1» текст «MD Viewer» процесс msedgewebview2 (2504) [10,116 — 971,1148] стиль 0x46000000 доп.0x00200000 видимо False
+  дочернее: 0xC0266 класс «Intermediate D3D Window» текст «» процесс msedgewebview2 (7244) [10,116 — 971,1148] стиль 0x5C000000 доп.0x00280024 видимо False
