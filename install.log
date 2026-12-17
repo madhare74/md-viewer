@@ -1,0 +1,1600 @@
+﻿2026-12-17 10:01:08.302   Log opened. (Time zone: UTC+00:00)
+2026-12-17 10:01:08.302   Setup version: Inno Setup version 6.7.1
+2026-12-17 10:01:08.302   Original Setup EXE: D:\a\md-viewer\md-viewer\artifacts\MDViewer-Setup.exe
+2026-12-17 10:01:08.302   Setup command line: /SL5="$20186,49967565,856576,D:\a\md-viewer\md-viewer\artifacts\MDViewer-Setup.exe" /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /TASKS=assoc /LOG=logs\install.log
+2026-12-17 10:01:08.302   Windows version: 10.0.26100
+2026-12-17 10:01:08.302   Windows architecture: x64 (64-bit)
+2026-12-17 10:01:08.302   Machine types supported by system: x86 x64
+2026-12-17 10:01:08.302   User privileges: Administrative
+2026-12-17 10:01:08.306   Administrative install mode: No
+2026-12-17 10:01:08.306   Install mode root key: HKEY_CURRENT_USER
+2026-12-17 10:01:08.306   64-bit install mode: Yes
+2026-12-17 10:01:08.306   RedirectionGuard status for current process: Enabled in enforcing mode
+2026-12-17 10:01:08.308   Created protected temporary directory: C:\Users\RUNNER~1\AppData\Local\Temp\is-N9H57HBVAT.tmp
+2026-12-17 10:01:08.822   Found 264 files to register with RestartManager.
+2026-12-17 10:01:08.822   Calling RestartManager's RmGetList.
+2026-12-17 10:01:08.832   RmGetList finished successfully.
+2026-12-17 10:01:08.832   RestartManager found no applications using one of our files.
+2026-12-17 10:01:08.834   Starting the installation process.
+2026-12-17 10:01:08.836   Creating directory: C:\Users\runneradmin\AppData\Local\Programs
+2026-12-17 10:01:08.836   Creating directory: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer
+2026-12-17 10:01:08.836   Directory for uninstall files: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer
+2026-12-17 10:01:08.836   Creating new uninstall log: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\unins000.dat
+2026-12-17 10:01:08.919   -- File entry --
+2026-12-17 10:01:08.919   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\unins000.exe
+2026-12-17 10:01:08.919   Non-default bitness: 32-bit
+2026-12-17 10:01:09.006   Time stamp of our file: 2026-12-17 10:01:07.955
+2026-12-17 10:01:09.006   Installing the file.
+2026-12-17 10:01:09.018   Successfully installed the file.
+2026-12-17 10:01:09.018   -- File entry --
+2026-12-17 10:01:09.018   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Accessibility.dll
+2026-12-17 10:01:09.020   Time stamp of our file: 2026-10-23 02:28:56.000
+2026-12-17 10:01:09.020   Installing the file.
+2026-12-17 10:01:09.020   Successfully installed the file.
+2026-12-17 10:01:09.020   -- File entry --
+2026-12-17 10:01:09.020   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\clretwrc.dll
+2026-12-17 10:01:09.020   Time stamp of our file: 2026-10-22 19:41:28.000
+2026-12-17 10:01:09.020   Installing the file.
+2026-12-17 10:01:09.027   Successfully installed the file.
+2026-12-17 10:01:09.029   -- File entry --
+2026-12-17 10:01:09.029   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\clrgc.dll
+2026-12-17 10:01:09.029   Time stamp of our file: 2026-10-22 19:39:16.000
+2026-12-17 10:01:09.029   Installing the file.
+2026-12-17 10:01:09.047   Successfully installed the file.
+2026-12-17 10:01:09.049   -- File entry --
+2026-12-17 10:01:09.049   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\clrjit.dll
+2026-12-17 10:01:09.049   Time stamp of our file: 2026-10-22 19:38:18.000
+2026-12-17 10:01:09.049   Installing the file.
+2026-12-17 10:01:09.103   Successfully installed the file.
+2026-12-17 10:01:09.103   -- File entry --
+2026-12-17 10:01:09.105   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\coreclr.dll
+2026-12-17 10:01:09.105   Time stamp of our file: 2026-10-22 19:35:30.000
+2026-12-17 10:01:09.105   Installing the file.
+2026-12-17 10:01:09.237   Successfully installed the file.
+2026-12-17 10:01:09.239   -- File entry --
+2026-12-17 10:01:09.239   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\createdump.exe
+2026-12-17 10:01:09.239   Time stamp of our file: 2026-10-22 19:41:28.000
+2026-12-17 10:01:09.239   Installing the file.
+2026-12-17 10:01:09.241   Successfully installed the file.
+2026-12-17 10:01:09.241   -- File entry --
+2026-12-17 10:01:09.241   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\D3DCompiler_47_cor3.dll
+2026-12-17 10:01:09.241   Time stamp of our file: 2026-01-27 06:18:40.000
+2026-12-17 10:01:09.241   Installing the file.
+2026-12-17 10:01:09.365   Successfully installed the file.
+2026-12-17 10:01:09.365   -- File entry --
+2026-12-17 10:01:09.365   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\DirectWriteForwarder.dll
+2026-12-17 10:01:09.365   Time stamp of our file: 2026-10-23 05:43:52.000
+2026-12-17 10:01:09.365   Installing the file.
+2026-12-17 10:01:09.381   Successfully installed the file.
+2026-12-17 10:01:09.381   -- File entry --
+2026-12-17 10:01:09.381   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\hostfxr.dll
+2026-12-17 10:01:09.381   Time stamp of our file: 2026-10-22 19:52:56.000
+2026-12-17 10:01:09.381   Installing the file.
+2026-12-17 10:01:09.391   Successfully installed the file.
+2026-12-17 10:01:09.391   -- File entry --
+2026-12-17 10:01:09.391   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\hostpolicy.dll
+2026-12-17 10:01:09.391   Time stamp of our file: 2026-10-22 19:52:58.000
+2026-12-17 10:01:09.391   Installing the file.
+2026-12-17 10:01:09.399   Successfully installed the file.
+2026-12-17 10:01:09.399   -- File entry --
+2026-12-17 10:01:09.399   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Markdig.dll
+2026-12-17 10:01:09.399   Time stamp of our file: 2024-10-25 20:07:12.000
+2026-12-17 10:01:09.399   Installing the file.
+2026-12-17 10:01:09.413   Successfully installed the file.
+2026-12-17 10:01:09.413   -- File entry --
+2026-12-17 10:01:09.413   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\MdViewer.Core.dll
+2026-12-17 10:01:09.413   Time stamp of our file: 2026-12-17 10:00:16.000
+2026-12-17 10:01:09.413   Installing the file.
+2026-12-17 10:01:09.421   Successfully installed the file.
+2026-12-17 10:01:09.421   -- File entry --
+2026-12-17 10:01:09.421   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\MDViewer.deps.json
+2026-12-17 10:01:09.421   Time stamp of our file: 2026-12-17 10:00:36.000
+2026-12-17 10:01:09.421   Installing the file.
+2026-12-17 10:01:09.421   Successfully installed the file.
+2026-12-17 10:01:09.421   -- File entry --
+2026-12-17 10:01:09.421   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\MDViewer.dll
+2026-12-17 10:01:09.421   Time stamp of our file: 2026-12-17 10:00:36.000
+2026-12-17 10:01:09.421   Installing the file.
+2026-12-17 10:01:09.427   Successfully installed the file.
+2026-12-17 10:01:09.427   -- File entry --
+2026-12-17 10:01:09.429   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\MDViewer.exe
+2026-12-17 10:01:09.429   Time stamp of our file: 2026-12-17 10:00:36.000
+2026-12-17 10:01:09.429   Installing the file.
+2026-12-17 10:01:09.432   Successfully installed the file.
+2026-12-17 10:01:09.432   -- File entry --
+2026-12-17 10:01:09.432   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\MDViewer.runtimeconfig.json
+2026-12-17 10:01:09.432   Time stamp of our file: 2026-12-17 10:00:36.000
+2026-12-17 10:01:09.432   Installing the file.
+2026-12-17 10:01:09.433   Successfully installed the file.
+2026-12-17 10:01:09.433   -- File entry --
+2026-12-17 10:01:09.433   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.CSharp.dll
+2026-12-17 10:01:09.434   Time stamp of our file: 2026-10-22 20:03:48.000
+2026-12-17 10:01:09.434   Installing the file.
+2026-12-17 10:01:09.465   Successfully installed the file.
+2026-12-17 10:01:09.465   -- File entry --
+2026-12-17 10:01:09.465   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.DiaSymReader.Native.amd64.dll
+2026-12-17 10:01:09.465   Time stamp of our file: 2026-10-14 16:08:44.000
+2026-12-17 10:01:09.465   Installing the file.
+2026-12-17 10:01:09.519   Successfully installed the file.
+2026-12-17 10:01:09.519   -- File entry --
+2026-12-17 10:01:09.519   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.VisualBasic.Core.dll
+2026-12-17 10:01:09.521   Time stamp of our file: 2026-10-22 20:03:50.000
+2026-12-17 10:01:09.521   Installing the file.
+2026-12-17 10:01:09.560   Successfully installed the file.
+2026-12-17 10:01:09.560   -- File entry --
+2026-12-17 10:01:09.560   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.VisualBasic.dll
+2026-12-17 10:01:09.560   Time stamp of our file: 2026-10-23 02:30:44.000
+2026-12-17 10:01:09.560   Installing the file.
+2026-12-17 10:01:09.562   Successfully installed the file.
+2026-12-17 10:01:09.562   -- File entry --
+2026-12-17 10:01:09.562   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.VisualBasic.Forms.dll
+2026-12-17 10:01:09.562   Time stamp of our file: 2026-10-23 05:43:44.000
+2026-12-17 10:01:09.562   Installing the file.
+2026-12-17 10:01:09.572   Successfully installed the file.
+2026-12-17 10:01:09.572   -- File entry --
+2026-12-17 10:01:09.572   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.Web.WebView2.Core.dll
+2026-12-17 10:01:09.572   Time stamp of our file: 2024-11-10 08:57:50.000
+2026-12-17 10:01:09.572   Installing the file.
+2026-12-17 10:01:09.583   Successfully installed the file.
+2026-12-17 10:01:09.583   -- File entry --
+2026-12-17 10:01:09.583   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.Web.WebView2.Core.xml
+2026-12-17 10:01:09.583   Time stamp of our file: 2024-11-10 08:45:24.000
+2026-12-17 10:01:09.583   Installing the file.
+2026-12-17 10:01:09.592   Successfully installed the file.
+2026-12-17 10:01:09.592   -- File entry --
+2026-12-17 10:01:09.592   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.Web.WebView2.WinForms.dll
+2026-12-17 10:01:09.592   Time stamp of our file: 2024-11-10 08:57:38.000
+2026-12-17 10:01:09.592   Installing the file.
+2026-12-17 10:01:09.594   Successfully installed the file.
+2026-12-17 10:01:09.594   -- File entry --
+2026-12-17 10:01:09.594   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.Web.WebView2.WinForms.xml
+2026-12-17 10:01:09.594   Time stamp of our file: 2024-11-10 08:45:22.000
+2026-12-17 10:01:09.594   Installing the file.
+2026-12-17 10:01:09.595   Successfully installed the file.
+2026-12-17 10:01:09.595   -- File entry --
+2026-12-17 10:01:09.595   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.Web.WebView2.Wpf.dll
+2026-12-17 10:01:09.595   Time stamp of our file: 2024-11-10 08:58:00.000
+2026-12-17 10:01:09.595   Installing the file.
+2026-12-17 10:01:09.598   Successfully installed the file.
+2026-12-17 10:01:09.598   -- File entry --
+2026-12-17 10:01:09.598   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.Web.WebView2.Wpf.xml
+2026-12-17 10:01:09.598   Time stamp of our file: 2024-11-10 08:45:22.000
+2026-12-17 10:01:09.598   Installing the file.
+2026-12-17 10:01:09.600   Successfully installed the file.
+2026-12-17 10:01:09.600   -- File entry --
+2026-12-17 10:01:09.600   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.Win32.Primitives.dll
+2026-12-17 10:01:09.601   Time stamp of our file: 2026-10-22 19:56:30.000
+2026-12-17 10:01:09.601   Installing the file.
+2026-12-17 10:01:09.601   Successfully installed the file.
+2026-12-17 10:01:09.601   -- File entry --
+2026-12-17 10:01:09.601   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.Win32.Registry.AccessControl.dll
+2026-12-17 10:01:09.601   Time stamp of our file: 2026-10-23 05:43:40.000
+2026-12-17 10:01:09.601   Installing the file.
+2026-12-17 10:01:09.605   Successfully installed the file.
+2026-12-17 10:01:09.605   -- File entry --
+2026-12-17 10:01:09.605   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.Win32.Registry.dll
+2026-12-17 10:01:09.605   Time stamp of our file: 2026-10-22 20:03:54.000
+2026-12-17 10:01:09.605   Installing the file.
+2026-12-17 10:01:09.609   Successfully installed the file.
+2026-12-17 10:01:09.609   -- File entry --
+2026-12-17 10:01:09.609   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\Microsoft.Win32.SystemEvents.dll
+2026-12-17 10:01:09.609   Time stamp of our file: 2026-10-23 05:43:40.000
+2026-12-17 10:01:09.609   Installing the file.
+2026-12-17 10:01:09.613   Successfully installed the file.
+2026-12-17 10:01:09.613   -- File entry --
+2026-12-17 10:01:09.613   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\mscordaccore.dll
+2026-12-17 10:01:09.613   Time stamp of our file: 2026-10-22 19:45:06.000
+2026-12-17 10:01:09.613   Installing the file.
+2026-12-17 10:01:09.650   Successfully installed the file.
+2026-12-17 10:01:09.650   -- File entry --
+2026-12-17 10:01:09.650   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\mscordaccore_amd64_amd64_8.0.3426.52217.dll
+2026-12-17 10:01:09.650   Time stamp of our file: 2026-10-22 19:45:06.000
+2026-12-17 10:01:09.650   Installing the file.
+2026-12-17 10:01:09.663   Successfully installed the file.
+2026-12-17 10:01:09.663   -- File entry --
+2026-12-17 10:01:09.663   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\mscordbi.dll
+2026-12-17 10:01:09.663   Time stamp of our file: 2026-10-22 19:44:24.000
+2026-12-17 10:01:09.663   Installing the file.
+2026-12-17 10:01:09.691   Successfully installed the file.
+2026-12-17 10:01:09.691   -- File entry --
+2026-12-17 10:01:09.691   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\mscorlib.dll
+2026-12-17 10:01:09.691   Time stamp of our file: 2026-10-22 19:58:20.000
+2026-12-17 10:01:09.691   Installing the file.
+2026-12-17 10:01:09.693   Successfully installed the file.
+2026-12-17 10:01:09.693   -- File entry --
+2026-12-17 10:01:09.693   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\mscorrc.dll
+2026-12-17 10:01:09.693   Time stamp of our file: 2026-10-22 19:41:32.000
+2026-12-17 10:01:09.693   Installing the file.
+2026-12-17 10:01:09.695   Successfully installed the file.
+2026-12-17 10:01:09.695   -- File entry --
+2026-12-17 10:01:09.695   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\msquic.dll
+2026-12-17 10:01:09.695   Time stamp of our file: 2026-10-20 01:23:08.000
+2026-12-17 10:01:09.695   Installing the file.
+2026-12-17 10:01:09.711   Successfully installed the file.
+2026-12-17 10:01:09.711   -- File entry --
+2026-12-17 10:01:09.711   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\netstandard.dll
+2026-12-17 10:01:09.712   Time stamp of our file: 2026-10-22 19:58:18.000
+2026-12-17 10:01:09.712   Installing the file.
+2026-12-17 10:01:09.715   Successfully installed the file.
+2026-12-17 10:01:09.715   -- File entry --
+2026-12-17 10:01:09.715   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PenImc_cor3.dll
+2026-12-17 10:01:09.715   Time stamp of our file: 2026-10-23 04:05:58.000
+2026-12-17 10:01:09.715   Installing the file.
+2026-12-17 10:01:09.718   Successfully installed the file.
+2026-12-17 10:01:09.718   -- File entry --
+2026-12-17 10:01:09.718   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationCore.dll
+2026-12-17 10:01:09.718   Time stamp of our file: 2026-10-23 05:43:54.000
+2026-12-17 10:01:09.718   Installing the file.
+2026-12-17 10:01:09.946   Successfully installed the file.
+2026-12-17 10:01:09.946   -- File entry --
+2026-12-17 10:01:09.946   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationFramework-SystemCore.dll
+2026-12-17 10:01:09.946   Time stamp of our file: 2026-10-23 05:43:54.000
+2026-12-17 10:01:09.946   Installing the file.
+2026-12-17 10:01:09.948   Successfully installed the file.
+2026-12-17 10:01:09.948   -- File entry --
+2026-12-17 10:01:09.948   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationFramework-SystemData.dll
+2026-12-17 10:01:09.948   Time stamp of our file: 2026-10-23 05:43:54.000
+2026-12-17 10:01:09.948   Installing the file.
+2026-12-17 10:01:09.950   Successfully installed the file.
+2026-12-17 10:01:09.950   -- File entry --
+2026-12-17 10:01:09.950   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationFramework-SystemDrawing.dll
+2026-12-17 10:01:09.950   Time stamp of our file: 2026-10-23 05:43:54.000
+2026-12-17 10:01:09.950   Installing the file.
+2026-12-17 10:01:09.952   Successfully installed the file.
+2026-12-17 10:01:09.952   -- File entry --
+2026-12-17 10:01:09.952   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationFramework-SystemXml.dll
+2026-12-17 10:01:09.952   Time stamp of our file: 2026-10-23 05:43:54.000
+2026-12-17 10:01:09.952   Installing the file.
+2026-12-17 10:01:09.952   Successfully installed the file.
+2026-12-17 10:01:09.952   -- File entry --
+2026-12-17 10:01:09.952   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationFramework-SystemXmlLinq.dll
+2026-12-17 10:01:09.952   Time stamp of our file: 2026-10-23 05:43:56.000
+2026-12-17 10:01:09.952   Installing the file.
+2026-12-17 10:01:09.954   Successfully installed the file.
+2026-12-17 10:01:09.954   -- File entry --
+2026-12-17 10:01:09.954   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationFramework.Aero.dll
+2026-12-17 10:01:09.954   Time stamp of our file: 2026-10-23 05:43:56.000
+2026-12-17 10:01:09.954   Installing the file.
+2026-12-17 10:01:09.965   Successfully installed the file.
+2026-12-17 10:01:09.965   -- File entry --
+2026-12-17 10:01:09.965   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationFramework.Aero2.dll
+2026-12-17 10:01:09.965   Time stamp of our file: 2026-10-23 05:43:56.000
+2026-12-17 10:01:09.965   Installing the file.
+2026-12-17 10:01:09.976   Successfully installed the file.
+2026-12-17 10:01:09.976   -- File entry --
+2026-12-17 10:01:09.976   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationFramework.AeroLite.dll
+2026-12-17 10:01:09.976   Time stamp of our file: 2026-10-23 05:43:56.000
+2026-12-17 10:01:09.976   Installing the file.
+2026-12-17 10:01:09.980   Successfully installed the file.
+2026-12-17 10:01:09.980   -- File entry --
+2026-12-17 10:01:09.980   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationFramework.Classic.dll
+2026-12-17 10:01:09.980   Time stamp of our file: 2026-10-23 05:43:56.000
+2026-12-17 10:01:09.980   Installing the file.
+2026-12-17 10:01:09.985   Successfully installed the file.
+2026-12-17 10:01:09.985   -- File entry --
+2026-12-17 10:01:09.985   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationFramework.dll
+2026-12-17 10:01:09.985   Time stamp of our file: 2026-10-23 05:44:02.000
+2026-12-17 10:01:09.985   Installing the file.
+2026-12-17 10:01:10.431   Successfully installed the file.
+2026-12-17 10:01:10.431   -- File entry --
+2026-12-17 10:01:10.431   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationFramework.Luna.dll
+2026-12-17 10:01:10.431   Time stamp of our file: 2026-10-23 05:43:56.000
+2026-12-17 10:01:10.431   Installing the file.
+2026-12-17 10:01:10.442   Successfully installed the file.
+2026-12-17 10:01:10.442   -- File entry --
+2026-12-17 10:01:10.442   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationFramework.Royale.dll
+2026-12-17 10:01:10.442   Time stamp of our file: 2026-10-23 05:43:58.000
+2026-12-17 10:01:10.442   Installing the file.
+2026-12-17 10:01:10.449   Successfully installed the file.
+2026-12-17 10:01:10.449   -- File entry --
+2026-12-17 10:01:10.449   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationNative_cor3.dll
+2026-12-17 10:01:10.449   Time stamp of our file: 2026-10-01 12:02:18.000
+2026-12-17 10:01:10.449   Installing the file.
+2026-12-17 10:01:10.484   Successfully installed the file.
+2026-12-17 10:01:10.484   -- File entry --
+2026-12-17 10:01:10.484   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\PresentationUI.dll
+2026-12-17 10:01:10.484   Time stamp of our file: 2026-10-23 05:44:04.000
+2026-12-17 10:01:10.484   Installing the file.
+2026-12-17 10:01:10.520   Successfully installed the file.
+2026-12-17 10:01:10.520   -- File entry --
+2026-12-17 10:01:10.520   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ReachFramework.dll
+2026-12-17 10:01:10.520   Time stamp of our file: 2026-10-23 05:44:04.000
+2026-12-17 10:01:10.520   Installing the file.
+2026-12-17 10:01:10.563   Successfully installed the file.
+2026-12-17 10:01:10.563   -- File entry --
+2026-12-17 10:01:10.563   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.AppContext.dll
+2026-12-17 10:01:10.563   Time stamp of our file: 2026-10-22 19:57:38.000
+2026-12-17 10:01:10.563   Installing the file.
+2026-12-17 10:01:10.565   Successfully installed the file.
+2026-12-17 10:01:10.565   -- File entry --
+2026-12-17 10:01:10.565   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Buffers.dll
+2026-12-17 10:01:10.565   Time stamp of our file: 2026-10-22 19:57:30.000
+2026-12-17 10:01:10.565   Installing the file.
+2026-12-17 10:01:10.565   Successfully installed the file.
+2026-12-17 10:01:10.565   -- File entry --
+2026-12-17 10:01:10.565   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.CodeDom.dll
+2026-12-17 10:01:10.565   Time stamp of our file: 2026-10-23 05:43:40.000
+2026-12-17 10:01:10.565   Installing the file.
+2026-12-17 10:01:10.582   Successfully installed the file.
+2026-12-17 10:01:10.582   -- File entry --
+2026-12-17 10:01:10.582   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Collections.Concurrent.dll
+2026-12-17 10:01:10.582   Time stamp of our file: 2026-10-22 20:03:58.000
+2026-12-17 10:01:10.582   Installing the file.
+2026-12-17 10:01:10.591   Successfully installed the file.
+2026-12-17 10:01:10.591   -- File entry --
+2026-12-17 10:01:10.591   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Collections.dll
+2026-12-17 10:01:10.591   Time stamp of our file: 2026-10-22 20:04:00.000
+2026-12-17 10:01:10.591   Installing the file.
+2026-12-17 10:01:10.599   Successfully installed the file.
+2026-12-17 10:01:10.599   -- File entry --
+2026-12-17 10:01:10.599   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Collections.Immutable.dll
+2026-12-17 10:01:10.599   Time stamp of our file: 2026-10-22 20:04:04.000
+2026-12-17 10:01:10.599   Installing the file.
+2026-12-17 10:01:10.620   Successfully installed the file.
+2026-12-17 10:01:10.620   -- File entry --
+2026-12-17 10:01:10.620   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Collections.NonGeneric.dll
+2026-12-17 10:01:10.622   Time stamp of our file: 2026-10-22 20:04:08.000
+2026-12-17 10:01:10.622   Installing the file.
+2026-12-17 10:01:10.625   Successfully installed the file.
+2026-12-17 10:01:10.625   -- File entry --
+2026-12-17 10:01:10.625   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Collections.Specialized.dll
+2026-12-17 10:01:10.625   Time stamp of our file: 2026-10-22 20:04:10.000
+2026-12-17 10:01:10.625   Installing the file.
+2026-12-17 10:01:10.628   Successfully installed the file.
+2026-12-17 10:01:10.628   -- File entry --
+2026-12-17 10:01:10.628   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.ComponentModel.Annotations.dll
+2026-12-17 10:01:10.628   Time stamp of our file: 2026-10-22 20:04:14.000
+2026-12-17 10:01:10.628   Installing the file.
+2026-12-17 10:01:10.634   Successfully installed the file.
+2026-12-17 10:01:10.634   -- File entry --
+2026-12-17 10:01:10.634   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.ComponentModel.DataAnnotations.dll
+2026-12-17 10:01:10.634   Time stamp of our file: 2026-10-22 19:57:46.000
+2026-12-17 10:01:10.634   Installing the file.
+2026-12-17 10:01:10.634   Successfully installed the file.
+2026-12-17 10:01:10.634   -- File entry --
+2026-12-17 10:01:10.634   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.ComponentModel.dll
+2026-12-17 10:01:10.634   Time stamp of our file: 2026-10-22 20:04:16.000
+2026-12-17 10:01:10.634   Installing the file.
+2026-12-17 10:01:10.638   Successfully installed the file.
+2026-12-17 10:01:10.638   -- File entry --
+2026-12-17 10:01:10.638   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.ComponentModel.EventBasedAsync.dll
+2026-12-17 10:01:10.638   Time stamp of our file: 2026-10-22 20:04:20.000
+2026-12-17 10:01:10.638   Installing the file.
+2026-12-17 10:01:10.640   Successfully installed the file.
+2026-12-17 10:01:10.640   -- File entry --
+2026-12-17 10:01:10.640   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.ComponentModel.Primitives.dll
+2026-12-17 10:01:10.640   Time stamp of our file: 2026-10-22 20:04:22.000
+2026-12-17 10:01:10.640   Installing the file.
+2026-12-17 10:01:10.643   Successfully installed the file.
+2026-12-17 10:01:10.643   -- File entry --
+2026-12-17 10:01:10.643   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.ComponentModel.TypeConverter.dll
+2026-12-17 10:01:10.643   Time stamp of our file: 2026-10-22 20:04:26.000
+2026-12-17 10:01:10.643   Installing the file.
+2026-12-17 10:01:10.664   Successfully installed the file.
+2026-12-17 10:01:10.664   -- File entry --
+2026-12-17 10:01:10.664   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Configuration.ConfigurationManager.dll
+2026-12-17 10:01:10.664   Time stamp of our file: 2026-10-23 05:43:42.000
+2026-12-17 10:01:10.664   Installing the file.
+2026-12-17 10:01:10.698   Successfully installed the file.
+2026-12-17 10:01:10.698   -- File entry --
+2026-12-17 10:01:10.698   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Configuration.dll
+2026-12-17 10:01:10.698   Time stamp of our file: 2026-10-22 19:57:38.000
+2026-12-17 10:01:10.698   Installing the file.
+2026-12-17 10:01:10.698   Successfully installed the file.
+2026-12-17 10:01:10.698   -- File entry --
+2026-12-17 10:01:10.698   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Console.dll
+2026-12-17 10:01:10.698   Time stamp of our file: 2026-10-22 20:04:30.000
+2026-12-17 10:01:10.698   Installing the file.
+2026-12-17 10:01:10.704   Successfully installed the file.
+2026-12-17 10:01:10.704   -- File entry --
+2026-12-17 10:01:10.704   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Core.dll
+2026-12-17 10:01:10.704   Time stamp of our file: 2026-10-22 19:58:00.000
+2026-12-17 10:01:10.704   Installing the file.
+2026-12-17 10:01:10.704   Successfully installed the file.
+2026-12-17 10:01:10.704   -- File entry --
+2026-12-17 10:01:10.704   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Data.Common.dll
+2026-12-17 10:01:10.706   Time stamp of our file: 2026-10-22 20:04:34.000
+2026-12-17 10:01:10.706   Installing the file.
+2026-12-17 10:01:10.792   Successfully installed the file.
+2026-12-17 10:01:10.792   -- File entry --
+2026-12-17 10:01:10.792   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Data.DataSetExtensions.dll
+2026-12-17 10:01:10.792   Time stamp of our file: 2026-10-22 19:58:04.000
+2026-12-17 10:01:10.792   Installing the file.
+2026-12-17 10:01:10.794   Successfully installed the file.
+2026-12-17 10:01:10.794   -- File entry --
+2026-12-17 10:01:10.794   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Data.dll
+2026-12-17 10:01:10.794   Time stamp of our file: 2026-10-22 19:58:08.000
+2026-12-17 10:01:10.794   Installing the file.
+2026-12-17 10:01:10.798   Successfully installed the file.
+2026-12-17 10:01:10.800   -- File entry --
+2026-12-17 10:01:10.800   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Design.dll
+2026-12-17 10:01:10.800   Time stamp of our file: 2026-10-23 02:30:52.000
+2026-12-17 10:01:10.800   Installing the file.
+2026-12-17 10:01:10.800   Successfully installed the file.
+2026-12-17 10:01:10.800   -- File entry --
+2026-12-17 10:01:10.800   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Diagnostics.Contracts.dll
+2026-12-17 10:01:10.800   Time stamp of our file: 2026-10-22 19:56:24.000
+2026-12-17 10:01:10.800   Installing the file.
+2026-12-17 10:01:10.802   Successfully installed the file.
+2026-12-17 10:01:10.802   -- File entry --
+2026-12-17 10:01:10.802   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Diagnostics.Debug.dll
+2026-12-17 10:01:10.802   Time stamp of our file: 2026-10-22 19:57:30.000
+2026-12-17 10:01:10.802   Installing the file.
+2026-12-17 10:01:10.802   Successfully installed the file.
+2026-12-17 10:01:10.802   -- File entry --
+2026-12-17 10:01:10.802   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Diagnostics.DiagnosticSource.dll
+2026-12-17 10:01:10.802   Time stamp of our file: 2026-10-22 20:04:36.000
+2026-12-17 10:01:10.802   Installing the file.
+2026-12-17 10:01:10.815   Successfully installed the file.
+2026-12-17 10:01:10.815   -- File entry --
+2026-12-17 10:01:10.815   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Diagnostics.EventLog.dll
+2026-12-17 10:01:10.815   Time stamp of our file: 2026-10-23 05:43:42.000
+2026-12-17 10:01:10.815   Installing the file.
+2026-12-17 10:01:10.826   Successfully installed the file.
+2026-12-17 10:01:10.826   -- File entry --
+2026-12-17 10:01:10.826   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Diagnostics.EventLog.Messages.dll
+2026-12-17 10:01:10.826   Time stamp of our file: 2026-10-22 19:35:00.000
+2026-12-17 10:01:10.826   Installing the file.
+2026-12-17 10:01:10.836   Successfully installed the file.
+2026-12-17 10:01:10.836   -- File entry --
+2026-12-17 10:01:10.836   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Diagnostics.FileVersionInfo.dll
+2026-12-17 10:01:10.836   Time stamp of our file: 2026-10-22 20:04:40.000
+2026-12-17 10:01:10.836   Installing the file.
+2026-12-17 10:01:10.838   Successfully installed the file.
+2026-12-17 10:01:10.838   -- File entry --
+2026-12-17 10:01:10.838   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Diagnostics.PerformanceCounter.dll
+2026-12-17 10:01:10.838   Time stamp of our file: 2026-10-23 05:43:42.000
+2026-12-17 10:01:10.838   Installing the file.
+2026-12-17 10:01:10.848   Successfully installed the file.
+2026-12-17 10:01:10.848   -- File entry --
+2026-12-17 10:01:10.848   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Diagnostics.Process.dll
+2026-12-17 10:01:10.848   Time stamp of our file: 2026-10-22 20:04:44.000
+2026-12-17 10:01:10.848   Installing the file.
+2026-12-17 10:01:10.856   Successfully installed the file.
+2026-12-17 10:01:10.856   -- File entry --
+2026-12-17 10:01:10.856   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Diagnostics.StackTrace.dll
+2026-12-17 10:01:10.856   Time stamp of our file: 2026-10-22 20:04:46.000
+2026-12-17 10:01:10.856   Installing the file.
+2026-12-17 10:01:10.858   Successfully installed the file.
+2026-12-17 10:01:10.858   -- File entry --
+2026-12-17 10:01:10.858   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Diagnostics.TextWriterTraceListener.dll
+2026-12-17 10:01:10.858   Time stamp of our file: 2026-10-22 20:04:50.000
+2026-12-17 10:01:10.858   Installing the file.
+2026-12-17 10:01:10.860   Successfully installed the file.
+2026-12-17 10:01:10.860   -- File entry --
+2026-12-17 10:01:10.860   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Diagnostics.Tools.dll
+2026-12-17 10:01:10.860   Time stamp of our file: 2026-10-22 19:57:46.000
+2026-12-17 10:01:10.860   Installing the file.
+2026-12-17 10:01:10.863   Successfully installed the file.
+2026-12-17 10:01:10.863   -- File entry --
+2026-12-17 10:01:10.863   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Diagnostics.TraceSource.dll
+2026-12-17 10:01:10.863   Time stamp of our file: 2026-10-22 20:04:52.000
+2026-12-17 10:01:10.863   Installing the file.
+2026-12-17 10:01:10.867   Successfully installed the file.
+2026-12-17 10:01:10.867   -- File entry --
+2026-12-17 10:01:10.867   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Diagnostics.Tracing.dll
+2026-12-17 10:01:10.867   Time stamp of our file: 2026-10-22 19:56:30.000
+2026-12-17 10:01:10.867   Installing the file.
+2026-12-17 10:01:10.867   Successfully installed the file.
+2026-12-17 10:01:10.867   -- File entry --
+2026-12-17 10:01:10.867   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.DirectoryServices.dll
+2026-12-17 10:01:10.867   Time stamp of our file: 2026-10-23 05:43:42.000
+2026-12-17 10:01:10.867   Installing the file.
+2026-12-17 10:01:10.897   Successfully installed the file.
+2026-12-17 10:01:10.897   -- File entry --
+2026-12-17 10:01:10.897   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.dll
+2026-12-17 10:01:10.897   Time stamp of our file: 2026-10-22 19:58:18.000
+2026-12-17 10:01:10.897   Installing the file.
+2026-12-17 10:01:10.899   Successfully installed the file.
+2026-12-17 10:01:10.899   -- File entry --
+2026-12-17 10:01:10.899   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Drawing.Common.dll
+2026-12-17 10:01:10.899   Time stamp of our file: 2026-10-23 05:43:46.000
+2026-12-17 10:01:10.899   Installing the file.
+2026-12-17 10:01:10.935   Successfully installed the file.
+2026-12-17 10:01:10.935   -- File entry --
+2026-12-17 10:01:10.935   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Drawing.Design.dll
+2026-12-17 10:01:10.935   Time stamp of our file: 2026-10-23 02:30:48.000
+2026-12-17 10:01:10.935   Installing the file.
+2026-12-17 10:01:10.937   Successfully installed the file.
+2026-12-17 10:01:10.937   -- File entry --
+2026-12-17 10:01:10.937   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Drawing.dll
+2026-12-17 10:01:10.937   Time stamp of our file: 2026-10-23 02:30:52.000
+2026-12-17 10:01:10.937   Installing the file.
+2026-12-17 10:01:10.939   Successfully installed the file.
+2026-12-17 10:01:10.939   -- File entry --
+2026-12-17 10:01:10.939   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Drawing.Primitives.dll
+2026-12-17 10:01:10.939   Time stamp of our file: 2026-10-22 20:04:56.000
+2026-12-17 10:01:10.939   Installing the file.
+2026-12-17 10:01:10.943   Successfully installed the file.
+2026-12-17 10:01:10.943   -- File entry --
+2026-12-17 10:01:10.943   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Dynamic.Runtime.dll
+2026-12-17 10:01:10.943   Time stamp of our file: 2026-10-22 19:57:34.000
+2026-12-17 10:01:10.943   Installing the file.
+2026-12-17 10:01:10.945   Successfully installed the file.
+2026-12-17 10:01:10.945   -- File entry --
+2026-12-17 10:01:10.945   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Formats.Asn1.dll
+2026-12-17 10:01:10.945   Time stamp of our file: 2026-10-22 20:04:58.000
+2026-12-17 10:01:10.945   Installing the file.
+2026-12-17 10:01:10.953   Successfully installed the file.
+2026-12-17 10:01:10.953   -- File entry --
+2026-12-17 10:01:10.953   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Formats.Tar.dll
+2026-12-17 10:01:10.953   Time stamp of our file: 2026-10-22 20:05:02.000
+2026-12-17 10:01:10.953   Installing the file.
+2026-12-17 10:01:10.961   Successfully installed the file.
+2026-12-17 10:01:10.961   -- File entry --
+2026-12-17 10:01:10.961   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Globalization.Calendars.dll
+2026-12-17 10:01:10.961   Time stamp of our file: 2026-10-22 19:57:42.000
+2026-12-17 10:01:10.961   Installing the file.
+2026-12-17 10:01:10.962   Successfully installed the file.
+2026-12-17 10:01:10.962   -- File entry --
+2026-12-17 10:01:10.962   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Globalization.dll
+2026-12-17 10:01:10.962   Time stamp of our file: 2026-10-22 19:57:36.000
+2026-12-17 10:01:10.962   Installing the file.
+2026-12-17 10:01:10.962   Successfully installed the file.
+2026-12-17 10:01:10.962   -- File entry --
+2026-12-17 10:01:10.962   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Globalization.Extensions.dll
+2026-12-17 10:01:10.964   Time stamp of our file: 2026-10-22 19:57:32.000
+2026-12-17 10:01:10.964   Installing the file.
+2026-12-17 10:01:10.964   Successfully installed the file.
+2026-12-17 10:01:10.964   -- File entry --
+2026-12-17 10:01:10.964   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.Compression.Brotli.dll
+2026-12-17 10:01:10.964   Time stamp of our file: 2026-10-22 20:05:06.000
+2026-12-17 10:01:10.964   Installing the file.
+2026-12-17 10:01:10.966   Successfully installed the file.
+2026-12-17 10:01:10.966   -- File entry --
+2026-12-17 10:01:10.966   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.Compression.dll
+2026-12-17 10:01:10.966   Time stamp of our file: 2026-10-22 20:05:08.000
+2026-12-17 10:01:10.966   Installing the file.
+2026-12-17 10:01:10.976   Successfully installed the file.
+2026-12-17 10:01:10.976   -- File entry --
+2026-12-17 10:01:10.976   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.Compression.FileSystem.dll
+2026-12-17 10:01:10.976   Time stamp of our file: 2026-10-22 19:57:44.000
+2026-12-17 10:01:10.976   Installing the file.
+2026-12-17 10:01:10.977   Successfully installed the file.
+2026-12-17 10:01:10.977   -- File entry --
+2026-12-17 10:01:10.977   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.Compression.Native.dll
+2026-12-17 10:01:10.977   Time stamp of our file: 2026-10-22 19:53:34.000
+2026-12-17 10:01:10.977   Installing the file.
+2026-12-17 10:01:11.000   Successfully installed the file.
+2026-12-17 10:01:11.000   -- File entry --
+2026-12-17 10:01:11.000   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.Compression.ZipFile.dll
+2026-12-17 10:01:11.000   Time stamp of our file: 2026-10-22 20:05:12.000
+2026-12-17 10:01:11.000   Installing the file.
+2026-12-17 10:01:11.002   Successfully installed the file.
+2026-12-17 10:01:11.002   -- File entry --
+2026-12-17 10:01:11.002   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.dll
+2026-12-17 10:01:11.002   Time stamp of our file: 2026-10-22 19:57:34.000
+2026-12-17 10:01:11.002   Installing the file.
+2026-12-17 10:01:11.004   Successfully installed the file.
+2026-12-17 10:01:11.004   -- File entry --
+2026-12-17 10:01:11.004   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.FileSystem.AccessControl.dll
+2026-12-17 10:01:11.004   Time stamp of our file: 2026-10-22 20:05:14.000
+2026-12-17 10:01:11.004   Installing the file.
+2026-12-17 10:01:11.006   Successfully installed the file.
+2026-12-17 10:01:11.006   -- File entry --
+2026-12-17 10:01:11.006   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.FileSystem.dll
+2026-12-17 10:01:11.006   Time stamp of our file: 2026-10-22 19:57:36.000
+2026-12-17 10:01:11.006   Installing the file.
+2026-12-17 10:01:11.010   Successfully installed the file.
+2026-12-17 10:01:11.010   -- File entry --
+2026-12-17 10:01:11.010   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.FileSystem.DriveInfo.dll
+2026-12-17 10:01:11.010   Time stamp of our file: 2026-10-22 20:05:18.000
+2026-12-17 10:01:11.010   Installing the file.
+2026-12-17 10:01:11.012   Successfully installed the file.
+2026-12-17 10:01:11.012   -- File entry --
+2026-12-17 10:01:11.012   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.FileSystem.Primitives.dll
+2026-12-17 10:01:11.012   Time stamp of our file: 2026-10-22 19:57:36.000
+2026-12-17 10:01:11.012   Installing the file.
+2026-12-17 10:01:11.012   Successfully installed the file.
+2026-12-17 10:01:11.012   -- File entry --
+2026-12-17 10:01:11.012   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.FileSystem.Watcher.dll
+2026-12-17 10:01:11.012   Time stamp of our file: 2026-10-22 20:05:22.000
+2026-12-17 10:01:11.012   Installing the file.
+2026-12-17 10:01:11.016   Successfully installed the file.
+2026-12-17 10:01:11.016   -- File entry --
+2026-12-17 10:01:11.016   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.IsolatedStorage.dll
+2026-12-17 10:01:11.016   Time stamp of our file: 2026-10-22 20:05:24.000
+2026-12-17 10:01:11.016   Installing the file.
+2026-12-17 10:01:11.018   Successfully installed the file.
+2026-12-17 10:01:11.018   -- File entry --
+2026-12-17 10:01:11.018   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.MemoryMappedFiles.dll
+2026-12-17 10:01:11.018   Time stamp of our file: 2026-10-22 20:05:28.000
+2026-12-17 10:01:11.018   Installing the file.
+2026-12-17 10:01:11.020   Successfully installed the file.
+2026-12-17 10:01:11.020   -- File entry --
+2026-12-17 10:01:11.020   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.Packaging.dll
+2026-12-17 10:01:11.020   Time stamp of our file: 2026-10-23 05:43:42.000
+2026-12-17 10:01:11.020   Installing the file.
+2026-12-17 10:01:11.029   Successfully installed the file.
+2026-12-17 10:01:11.029   -- File entry --
+2026-12-17 10:01:11.029   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.Pipes.AccessControl.dll
+2026-12-17 10:01:11.029   Time stamp of our file: 2026-10-22 19:55:48.000
+2026-12-17 10:01:11.029   Installing the file.
+2026-12-17 10:01:11.029   Successfully installed the file.
+2026-12-17 10:01:11.029   -- File entry --
+2026-12-17 10:01:11.029   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.Pipes.dll
+2026-12-17 10:01:11.029   Time stamp of our file: 2026-10-22 20:05:30.000
+2026-12-17 10:01:11.029   Installing the file.
+2026-12-17 10:01:11.033   Successfully installed the file.
+2026-12-17 10:01:11.033   -- File entry --
+2026-12-17 10:01:11.033   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.IO.UnmanagedMemoryStream.dll
+2026-12-17 10:01:11.035   Time stamp of our file: 2026-10-22 19:57:40.000
+2026-12-17 10:01:11.035   Installing the file.
+2026-12-17 10:01:11.035   Successfully installed the file.
+2026-12-17 10:01:11.035   -- File entry --
+2026-12-17 10:01:11.035   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Linq.dll
+2026-12-17 10:01:11.035   Time stamp of our file: 2026-10-22 20:05:34.000
+2026-12-17 10:01:11.035   Installing the file.
+2026-12-17 10:01:11.051   Successfully installed the file.
+2026-12-17 10:01:11.051   -- File entry --
+2026-12-17 10:01:11.051   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Linq.Expressions.dll
+2026-12-17 10:01:11.051   Time stamp of our file: 2026-10-22 20:05:40.000
+2026-12-17 10:01:11.051   Installing the file.
+2026-12-17 10:01:11.134   Successfully installed the file.
+2026-12-17 10:01:11.134   -- File entry --
+2026-12-17 10:01:11.134   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Linq.Parallel.dll
+2026-12-17 10:01:11.134   Time stamp of our file: 2026-10-22 20:05:44.000
+2026-12-17 10:01:11.134   Installing the file.
+2026-12-17 10:01:11.155   Successfully installed the file.
+2026-12-17 10:01:11.155   -- File entry --
+2026-12-17 10:01:11.155   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Linq.Queryable.dll
+2026-12-17 10:01:11.156   Time stamp of our file: 2026-10-22 20:05:46.000
+2026-12-17 10:01:11.156   Installing the file.
+2026-12-17 10:01:11.160   Successfully installed the file.
+2026-12-17 10:01:11.160   -- File entry --
+2026-12-17 10:01:11.160   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Memory.dll
+2026-12-17 10:01:11.160   Time stamp of our file: 2026-10-22 20:05:50.000
+2026-12-17 10:01:11.160   Installing the file.
+2026-12-17 10:01:11.164   Successfully installed the file.
+2026-12-17 10:01:11.165   -- File entry --
+2026-12-17 10:01:11.165   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.dll
+2026-12-17 10:01:11.165   Time stamp of our file: 2026-10-22 19:57:40.000
+2026-12-17 10:01:11.165   Installing the file.
+2026-12-17 10:01:11.166   Successfully installed the file.
+2026-12-17 10:01:11.166   -- File entry --
+2026-12-17 10:01:11.166   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.Http.dll
+2026-12-17 10:01:11.166   Time stamp of our file: 2026-10-22 20:05:54.000
+2026-12-17 10:01:11.166   Installing the file.
+2026-12-17 10:01:11.214   Successfully installed the file.
+2026-12-17 10:01:11.214   -- File entry --
+2026-12-17 10:01:11.214   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.Http.Json.dll
+2026-12-17 10:01:11.214   Time stamp of our file: 2026-10-22 20:05:56.000
+2026-12-17 10:01:11.214   Installing the file.
+2026-12-17 10:01:11.219   Successfully installed the file.
+2026-12-17 10:01:11.219   -- File entry --
+2026-12-17 10:01:11.219   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.HttpListener.dll
+2026-12-17 10:01:11.219   Time stamp of our file: 2026-10-22 20:06:00.000
+2026-12-17 10:01:11.219   Installing the file.
+2026-12-17 10:01:11.236   Successfully installed the file.
+2026-12-17 10:01:11.236   -- File entry --
+2026-12-17 10:01:11.236   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.Mail.dll
+2026-12-17 10:01:11.236   Time stamp of our file: 2026-10-22 20:06:02.000
+2026-12-17 10:01:11.236   Installing the file.
+2026-12-17 10:01:11.249   Successfully installed the file.
+2026-12-17 10:01:11.249   -- File entry --
+2026-12-17 10:01:11.249   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.NameResolution.dll
+2026-12-17 10:01:11.249   Time stamp of our file: 2026-10-22 20:06:06.000
+2026-12-17 10:01:11.249   Installing the file.
+2026-12-17 10:01:11.253   Successfully installed the file.
+2026-12-17 10:01:11.253   -- File entry --
+2026-12-17 10:01:11.253   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.NetworkInformation.dll
+2026-12-17 10:01:11.253   Time stamp of our file: 2026-10-22 20:06:10.000
+2026-12-17 10:01:11.253   Installing the file.
+2026-12-17 10:01:11.257   Successfully installed the file.
+2026-12-17 10:01:11.257   -- File entry --
+2026-12-17 10:01:11.257   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.Ping.dll
+2026-12-17 10:01:11.257   Time stamp of our file: 2026-10-22 20:06:12.000
+2026-12-17 10:01:11.257   Installing the file.
+2026-12-17 10:01:11.261   Successfully installed the file.
+2026-12-17 10:01:11.261   -- File entry --
+2026-12-17 10:01:11.261   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.Primitives.dll
+2026-12-17 10:01:11.261   Time stamp of our file: 2026-10-22 20:06:16.000
+2026-12-17 10:01:11.261   Installing the file.
+2026-12-17 10:01:11.268   Successfully installed the file.
+2026-12-17 10:01:11.268   -- File entry --
+2026-12-17 10:01:11.268   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.Quic.dll
+2026-12-17 10:01:11.268   Time stamp of our file: 2026-10-22 20:06:18.000
+2026-12-17 10:01:11.268   Installing the file.
+2026-12-17 10:01:11.276   Successfully installed the file.
+2026-12-17 10:01:11.276   -- File entry --
+2026-12-17 10:01:11.276   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.Requests.dll
+2026-12-17 10:01:11.276   Time stamp of our file: 2026-10-22 20:06:22.000
+2026-12-17 10:01:11.276   Installing the file.
+2026-12-17 10:01:11.286   Successfully installed the file.
+2026-12-17 10:01:11.286   -- File entry --
+2026-12-17 10:01:11.286   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.Security.dll
+2026-12-17 10:01:11.286   Time stamp of our file: 2026-10-22 20:06:26.000
+2026-12-17 10:01:11.286   Installing the file.
+2026-12-17 10:01:11.306   Successfully installed the file.
+2026-12-17 10:01:11.306   -- File entry --
+2026-12-17 10:01:11.306   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.ServicePoint.dll
+2026-12-17 10:01:11.306   Time stamp of our file: 2026-10-22 20:06:28.000
+2026-12-17 10:01:11.306   Installing the file.
+2026-12-17 10:01:11.308   Successfully installed the file.
+2026-12-17 10:01:11.308   -- File entry --
+2026-12-17 10:01:11.308   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.Sockets.dll
+2026-12-17 10:01:11.308   Time stamp of our file: 2026-10-22 20:06:32.000
+2026-12-17 10:01:11.308   Installing the file.
+2026-12-17 10:01:11.324   Successfully installed the file.
+2026-12-17 10:01:11.324   -- File entry --
+2026-12-17 10:01:11.324   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.WebClient.dll
+2026-12-17 10:01:11.324   Time stamp of our file: 2026-10-22 20:06:36.000
+2026-12-17 10:01:11.324   Installing the file.
+2026-12-17 10:01:11.330   Successfully installed the file.
+2026-12-17 10:01:11.330   -- File entry --
+2026-12-17 10:01:11.330   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.WebHeaderCollection.dll
+2026-12-17 10:01:11.330   Time stamp of our file: 2026-10-22 20:06:38.000
+2026-12-17 10:01:11.330   Installing the file.
+2026-12-17 10:01:11.335   Successfully installed the file.
+2026-12-17 10:01:11.335   -- File entry --
+2026-12-17 10:01:11.335   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.WebProxy.dll
+2026-12-17 10:01:11.335   Time stamp of our file: 2026-10-22 20:06:42.000
+2026-12-17 10:01:11.335   Installing the file.
+2026-12-17 10:01:11.337   Successfully installed the file.
+2026-12-17 10:01:11.337   -- File entry --
+2026-12-17 10:01:11.337   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.WebSockets.Client.dll
+2026-12-17 10:01:11.337   Time stamp of our file: 2026-10-22 20:06:44.000
+2026-12-17 10:01:11.337   Installing the file.
+2026-12-17 10:01:11.339   Successfully installed the file.
+2026-12-17 10:01:11.339   -- File entry --
+2026-12-17 10:01:11.339   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Net.WebSockets.dll
+2026-12-17 10:01:11.339   Time stamp of our file: 2026-10-22 20:06:48.000
+2026-12-17 10:01:11.339   Installing the file.
+2026-12-17 10:01:11.346   Successfully installed the file.
+2026-12-17 10:01:11.346   -- File entry --
+2026-12-17 10:01:11.346   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Numerics.dll
+2026-12-17 10:01:11.346   Time stamp of our file: 2026-10-22 19:57:44.000
+2026-12-17 10:01:11.346   Installing the file.
+2026-12-17 10:01:11.347   Successfully installed the file.
+2026-12-17 10:01:11.347   -- File entry --
+2026-12-17 10:01:11.347   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Numerics.Vectors.dll
+2026-12-17 10:01:11.347   Time stamp of our file: 2026-10-22 19:57:04.000
+2026-12-17 10:01:11.347   Installing the file.
+2026-12-17 10:01:11.347   Successfully installed the file.
+2026-12-17 10:01:11.347   -- File entry --
+2026-12-17 10:01:11.347   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.ObjectModel.dll
+2026-12-17 10:01:11.347   Time stamp of our file: 2026-10-22 20:06:50.000
+2026-12-17 10:01:11.347   Installing the file.
+2026-12-17 10:01:11.351   Successfully installed the file.
+2026-12-17 10:01:11.351   -- File entry --
+2026-12-17 10:01:11.351   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Printing.dll
+2026-12-17 10:01:11.351   Time stamp of our file: 2026-10-23 05:44:04.000
+2026-12-17 10:01:11.351   Installing the file.
+2026-12-17 10:01:11.376   Successfully installed the file.
+2026-12-17 10:01:11.376   -- File entry --
+2026-12-17 10:01:11.376   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Private.CoreLib.dll
+2026-12-17 10:01:11.376   Time stamp of our file: 2026-10-22 19:50:04.000
+2026-12-17 10:01:11.376   Installing the file.
+2026-12-17 10:01:11.721   Successfully installed the file.
+2026-12-17 10:01:11.724   -- File entry --
+2026-12-17 10:01:11.724   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Private.DataContractSerialization.dll
+2026-12-17 10:01:11.724   Time stamp of our file: 2026-10-22 20:06:54.000
+2026-12-17 10:01:11.724   Installing the file.
+2026-12-17 10:01:11.781   Successfully installed the file.
+2026-12-17 10:01:11.781   -- File entry --
+2026-12-17 10:01:11.781   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Private.Uri.dll
+2026-12-17 10:01:11.781   Time stamp of our file: 2026-10-22 20:06:58.000
+2026-12-17 10:01:11.781   Installing the file.
+2026-12-17 10:01:11.791   Successfully installed the file.
+2026-12-17 10:01:11.791   -- File entry --
+2026-12-17 10:01:11.791   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Private.Xml.dll
+2026-12-17 10:01:11.791   Time stamp of our file: 2026-10-22 20:07:04.000
+2026-12-17 10:01:11.791   Installing the file.
+2026-12-17 10:01:12.012   Successfully installed the file.
+2026-12-17 10:01:12.013   -- File entry --
+2026-12-17 10:01:12.013   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Private.Xml.Linq.dll
+2026-12-17 10:01:12.013   Time stamp of our file: 2026-10-22 20:07:08.000
+2026-12-17 10:01:12.013   Installing the file.
+2026-12-17 10:01:12.025   Successfully installed the file.
+2026-12-17 10:01:12.025   -- File entry --
+2026-12-17 10:01:12.025   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Reflection.DispatchProxy.dll
+2026-12-17 10:01:12.025   Time stamp of our file: 2026-10-22 20:07:10.000
+2026-12-17 10:01:12.025   Installing the file.
+2026-12-17 10:01:12.027   Successfully installed the file.
+2026-12-17 10:01:12.028   -- File entry --
+2026-12-17 10:01:12.028   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Reflection.dll
+2026-12-17 10:01:12.028   Time stamp of our file: 2026-10-22 19:57:40.000
+2026-12-17 10:01:12.028   Installing the file.
+2026-12-17 10:01:12.029   Successfully installed the file.
+2026-12-17 10:01:12.029   -- File entry --
+2026-12-17 10:01:12.029   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Reflection.Emit.dll
+2026-12-17 10:01:12.029   Time stamp of our file: 2026-10-22 20:07:14.000
+2026-12-17 10:01:12.029   Installing the file.
+2026-12-17 10:01:12.032   Successfully installed the file.
+2026-12-17 10:01:12.032   -- File entry --
+2026-12-17 10:01:12.032   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Reflection.Emit.ILGeneration.dll
+2026-12-17 10:01:12.032   Time stamp of our file: 2026-10-22 19:57:00.000
+2026-12-17 10:01:12.032   Installing the file.
+2026-12-17 10:01:12.036   Successfully installed the file.
+2026-12-17 10:01:12.036   -- File entry --
+2026-12-17 10:01:12.036   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Reflection.Emit.Lightweight.dll
+2026-12-17 10:01:12.036   Time stamp of our file: 2026-10-22 19:57:00.000
+2026-12-17 10:01:12.036   Installing the file.
+2026-12-17 10:01:12.038   Successfully installed the file.
+2026-12-17 10:01:12.038   -- File entry --
+2026-12-17 10:01:12.038   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Reflection.Extensions.dll
+2026-12-17 10:01:12.038   Time stamp of our file: 2026-10-22 19:57:36.000
+2026-12-17 10:01:12.038   Installing the file.
+2026-12-17 10:01:12.038   Successfully installed the file.
+2026-12-17 10:01:12.038   -- File entry --
+2026-12-17 10:01:12.038   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Reflection.Metadata.dll
+2026-12-17 10:01:12.038   Time stamp of our file: 2026-10-22 20:07:18.000
+2026-12-17 10:01:12.038   Installing the file.
+2026-12-17 10:01:12.069   Successfully installed the file.
+2026-12-17 10:01:12.069   -- File entry --
+2026-12-17 10:01:12.069   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Reflection.Primitives.dll
+2026-12-17 10:01:12.069   Time stamp of our file: 2026-10-22 19:57:04.000
+2026-12-17 10:01:12.069   Installing the file.
+2026-12-17 10:01:12.070   Successfully installed the file.
+2026-12-17 10:01:12.070   -- File entry --
+2026-12-17 10:01:12.070   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Reflection.TypeExtensions.dll
+2026-12-17 10:01:12.070   Time stamp of our file: 2026-10-22 20:07:20.000
+2026-12-17 10:01:12.070   Installing the file.
+2026-12-17 10:01:12.072   Successfully installed the file.
+2026-12-17 10:01:12.072   -- File entry --
+2026-12-17 10:01:12.072   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Resources.Extensions.dll
+2026-12-17 10:01:12.072   Time stamp of our file: 2026-10-23 05:43:42.000
+2026-12-17 10:01:12.072   Installing the file.
+2026-12-17 10:01:12.076   Successfully installed the file.
+2026-12-17 10:01:12.076   -- File entry --
+2026-12-17 10:01:12.076   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Resources.Reader.dll
+2026-12-17 10:01:12.076   Time stamp of our file: 2026-10-22 19:57:36.000
+2026-12-17 10:01:12.076   Installing the file.
+2026-12-17 10:01:12.077   Successfully installed the file.
+2026-12-17 10:01:12.077   -- File entry --
+2026-12-17 10:01:12.077   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Resources.ResourceManager.dll
+2026-12-17 10:01:12.077   Time stamp of our file: 2026-10-22 19:57:34.000
+2026-12-17 10:01:12.077   Installing the file.
+2026-12-17 10:01:12.078   Successfully installed the file.
+2026-12-17 10:01:12.078   -- File entry --
+2026-12-17 10:01:12.078   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Resources.Writer.dll
+2026-12-17 10:01:12.078   Time stamp of our file: 2026-10-22 20:07:24.000
+2026-12-17 10:01:12.078   Installing the file.
+2026-12-17 10:01:12.079   Successfully installed the file.
+2026-12-17 10:01:12.079   -- File entry --
+2026-12-17 10:01:12.079   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.CompilerServices.Unsafe.dll
+2026-12-17 10:01:12.079   Time stamp of our file: 2026-10-22 19:57:40.000
+2026-12-17 10:01:12.079   Installing the file.
+2026-12-17 10:01:12.081   Successfully installed the file.
+2026-12-17 10:01:12.081   -- File entry --
+2026-12-17 10:01:12.081   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.CompilerServices.VisualC.dll
+2026-12-17 10:01:12.081   Time stamp of our file: 2026-10-22 20:07:26.000
+2026-12-17 10:01:12.081   Installing the file.
+2026-12-17 10:01:12.081   Successfully installed the file.
+2026-12-17 10:01:12.081   -- File entry --
+2026-12-17 10:01:12.081   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.dll
+2026-12-17 10:01:12.081   Time stamp of our file: 2026-10-22 19:57:22.000
+2026-12-17 10:01:12.081   Installing the file.
+2026-12-17 10:01:12.083   Successfully installed the file.
+2026-12-17 10:01:12.083   -- File entry --
+2026-12-17 10:01:12.083   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.Extensions.dll
+2026-12-17 10:01:12.083   Time stamp of our file: 2026-10-22 19:57:34.000
+2026-12-17 10:01:12.083   Installing the file.
+2026-12-17 10:01:12.085   Successfully installed the file.
+2026-12-17 10:01:12.085   -- File entry --
+2026-12-17 10:01:12.085   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.Handles.dll
+2026-12-17 10:01:12.085   Time stamp of our file: 2026-10-22 19:57:34.000
+2026-12-17 10:01:12.085   Installing the file.
+2026-12-17 10:01:12.085   Successfully installed the file.
+2026-12-17 10:01:12.085   -- File entry --
+2026-12-17 10:01:12.085   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.InteropServices.dll
+2026-12-17 10:01:12.085   Time stamp of our file: 2026-10-22 20:07:30.000
+2026-12-17 10:01:12.085   Installing the file.
+2026-12-17 10:01:12.089   Successfully installed the file.
+2026-12-17 10:01:12.089   -- File entry --
+2026-12-17 10:01:12.089   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.InteropServices.JavaScript.dll
+2026-12-17 10:01:12.089   Time stamp of our file: 2026-10-22 20:07:32.000
+2026-12-17 10:01:12.089   Installing the file.
+2026-12-17 10:01:12.090   Successfully installed the file.
+2026-12-17 10:01:12.091   -- File entry --
+2026-12-17 10:01:12.091   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.InteropServices.RuntimeInformation.dll
+2026-12-17 10:01:12.091   Time stamp of our file: 2026-10-22 19:57:38.000
+2026-12-17 10:01:12.091   Installing the file.
+2026-12-17 10:01:12.092   Successfully installed the file.
+2026-12-17 10:01:12.092   -- File entry --
+2026-12-17 10:01:12.092   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.Intrinsics.dll
+2026-12-17 10:01:12.092   Time stamp of our file: 2026-10-22 19:57:08.000
+2026-12-17 10:01:12.092   Installing the file.
+2026-12-17 10:01:12.092   Successfully installed the file.
+2026-12-17 10:01:12.092   -- File entry --
+2026-12-17 10:01:12.092   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.Loader.dll
+2026-12-17 10:01:12.093   Time stamp of our file: 2026-10-22 19:57:18.000
+2026-12-17 10:01:12.093   Installing the file.
+2026-12-17 10:01:12.093   Successfully installed the file.
+2026-12-17 10:01:12.094   -- File entry --
+2026-12-17 10:01:12.094   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.Numerics.dll
+2026-12-17 10:01:12.094   Time stamp of our file: 2026-10-22 20:07:36.000
+2026-12-17 10:01:12.094   Installing the file.
+2026-12-17 10:01:12.104   Successfully installed the file.
+2026-12-17 10:01:12.104   -- File entry --
+2026-12-17 10:01:12.104   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.Serialization.dll
+2026-12-17 10:01:12.104   Time stamp of our file: 2026-10-22 19:57:40.000
+2026-12-17 10:01:12.104   Installing the file.
+2026-12-17 10:01:12.105   Successfully installed the file.
+2026-12-17 10:01:12.105   -- File entry --
+2026-12-17 10:01:12.105   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.Serialization.Formatters.dll
+2026-12-17 10:01:12.105   Time stamp of our file: 2026-10-22 20:07:40.000
+2026-12-17 10:01:12.105   Installing the file.
+2026-12-17 10:01:12.115   Successfully installed the file.
+2026-12-17 10:01:12.115   -- File entry --
+2026-12-17 10:01:12.115   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.Serialization.Json.dll
+2026-12-17 10:01:12.115   Time stamp of our file: 2026-10-22 19:56:30.000
+2026-12-17 10:01:12.115   Installing the file.
+2026-12-17 10:01:12.115   Successfully installed the file.
+2026-12-17 10:01:12.115   -- File entry --
+2026-12-17 10:01:12.115   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.Serialization.Primitives.dll
+2026-12-17 10:01:12.115   Time stamp of our file: 2026-10-22 20:07:42.000
+2026-12-17 10:01:12.115   Installing the file.
+2026-12-17 10:01:12.117   Successfully installed the file.
+2026-12-17 10:01:12.117   -- File entry --
+2026-12-17 10:01:12.117   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Runtime.Serialization.Xml.dll
+2026-12-17 10:01:12.117   Time stamp of our file: 2026-10-22 19:56:22.000
+2026-12-17 10:01:12.117   Installing the file.
+2026-12-17 10:01:12.119   Successfully installed the file.
+2026-12-17 10:01:12.119   -- File entry --
+2026-12-17 10:01:12.119   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.AccessControl.dll
+2026-12-17 10:01:12.119   Time stamp of our file: 2026-10-22 20:07:46.000
+2026-12-17 10:01:12.119   Installing the file.
+2026-12-17 10:01:12.125   Successfully installed the file.
+2026-12-17 10:01:12.125   -- File entry --
+2026-12-17 10:01:12.125   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Claims.dll
+2026-12-17 10:01:12.125   Time stamp of our file: 2026-10-22 20:07:48.000
+2026-12-17 10:01:12.125   Installing the file.
+2026-12-17 10:01:12.129   Successfully installed the file.
+2026-12-17 10:01:12.129   -- File entry --
+2026-12-17 10:01:12.129   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Cryptography.Algorithms.dll
+2026-12-17 10:01:12.129   Time stamp of our file: 2026-10-22 19:57:42.000
+2026-12-17 10:01:12.129   Installing the file.
+2026-12-17 10:01:12.129   Successfully installed the file.
+2026-12-17 10:01:12.129   -- File entry --
+2026-12-17 10:01:12.129   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Cryptography.Cng.dll
+2026-12-17 10:01:12.131   Time stamp of our file: 2026-10-22 19:57:46.000
+2026-12-17 10:01:12.131   Installing the file.
+2026-12-17 10:01:12.131   Successfully installed the file.
+2026-12-17 10:01:12.131   -- File entry --
+2026-12-17 10:01:12.131   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Cryptography.Csp.dll
+2026-12-17 10:01:12.131   Time stamp of our file: 2026-10-22 19:57:38.000
+2026-12-17 10:01:12.131   Installing the file.
+2026-12-17 10:01:12.132   Successfully installed the file.
+2026-12-17 10:01:12.132   -- File entry --
+2026-12-17 10:01:12.132   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Cryptography.dll
+2026-12-17 10:01:12.132   Time stamp of our file: 2026-10-22 20:07:52.000
+2026-12-17 10:01:12.132   Installing the file.
+2026-12-17 10:01:12.188   Successfully installed the file.
+2026-12-17 10:01:12.188   -- File entry --
+2026-12-17 10:01:12.188   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Cryptography.Encoding.dll
+2026-12-17 10:01:12.188   Time stamp of our file: 2026-10-22 19:57:42.000
+2026-12-17 10:01:12.188   Installing the file.
+2026-12-17 10:01:12.189   Successfully installed the file.
+2026-12-17 10:01:12.189   -- File entry --
+2026-12-17 10:01:12.189   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Cryptography.OpenSsl.dll
+2026-12-17 10:01:12.189   Time stamp of our file: 2026-10-22 19:57:40.000
+2026-12-17 10:01:12.189   Installing the file.
+2026-12-17 10:01:12.189   Successfully installed the file.
+2026-12-17 10:01:12.189   -- File entry --
+2026-12-17 10:01:12.189   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Cryptography.Pkcs.dll
+2026-12-17 10:01:12.189   Time stamp of our file: 2026-10-23 05:43:44.000
+2026-12-17 10:01:12.189   Installing the file.
+2026-12-17 10:01:12.210   Successfully installed the file.
+2026-12-17 10:01:12.210   -- File entry --
+2026-12-17 10:01:12.210   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Cryptography.Primitives.dll
+2026-12-17 10:01:12.210   Time stamp of our file: 2026-10-22 19:57:42.000
+2026-12-17 10:01:12.210   Installing the file.
+2026-12-17 10:01:12.211   Successfully installed the file.
+2026-12-17 10:01:12.211   -- File entry --
+2026-12-17 10:01:12.211   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Cryptography.ProtectedData.dll
+2026-12-17 10:01:12.211   Time stamp of our file: 2026-10-23 05:43:44.000
+2026-12-17 10:01:12.211   Installing the file.
+2026-12-17 10:01:12.213   Successfully installed the file.
+2026-12-17 10:01:12.213   -- File entry --
+2026-12-17 10:01:12.213   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Cryptography.X509Certificates.dll
+2026-12-17 10:01:12.213   Time stamp of our file: 2026-10-22 19:57:44.000
+2026-12-17 10:01:12.213   Installing the file.
+2026-12-17 10:01:12.214   Successfully installed the file.
+2026-12-17 10:01:12.214   -- File entry --
+2026-12-17 10:01:12.214   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Cryptography.Xml.dll
+2026-12-17 10:01:12.214   Time stamp of our file: 2026-10-23 05:43:44.000
+2026-12-17 10:01:12.214   Installing the file.
+2026-12-17 10:01:12.227   Successfully installed the file.
+2026-12-17 10:01:12.227   -- File entry --
+2026-12-17 10:01:12.227   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.dll
+2026-12-17 10:01:12.227   Time stamp of our file: 2026-10-22 19:57:40.000
+2026-12-17 10:01:12.227   Installing the file.
+2026-12-17 10:01:12.229   Successfully installed the file.
+2026-12-17 10:01:12.229   -- File entry --
+2026-12-17 10:01:12.229   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Permissions.dll
+2026-12-17 10:01:12.229   Time stamp of our file: 2026-10-23 05:43:44.000
+2026-12-17 10:01:12.229   Installing the file.
+2026-12-17 10:01:12.234   Successfully installed the file.
+2026-12-17 10:01:12.234   -- File entry --
+2026-12-17 10:01:12.234   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Principal.dll
+2026-12-17 10:01:12.234   Time stamp of our file: 2026-10-22 19:57:30.000
+2026-12-17 10:01:12.234   Installing the file.
+2026-12-17 10:01:12.238   Successfully installed the file.
+2026-12-17 10:01:12.238   -- File entry --
+2026-12-17 10:01:12.238   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.Principal.Windows.dll
+2026-12-17 10:01:12.238   Time stamp of our file: 2026-10-22 20:07:56.000
+2026-12-17 10:01:12.238   Installing the file.
+2026-12-17 10:01:12.243   Successfully installed the file.
+2026-12-17 10:01:12.244   -- File entry --
+2026-12-17 10:01:12.244   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Security.SecureString.dll
+2026-12-17 10:01:12.244   Time stamp of our file: 2026-10-22 19:57:34.000
+2026-12-17 10:01:12.244   Installing the file.
+2026-12-17 10:01:12.245   Successfully installed the file.
+2026-12-17 10:01:12.245   -- File entry --
+2026-12-17 10:01:12.245   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.ServiceModel.Web.dll
+2026-12-17 10:01:12.245   Time stamp of our file: 2026-10-22 19:57:42.000
+2026-12-17 10:01:12.245   Installing the file.
+2026-12-17 10:01:12.246   Successfully installed the file.
+2026-12-17 10:01:12.246   -- File entry --
+2026-12-17 10:01:12.246   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.ServiceProcess.dll
+2026-12-17 10:01:12.246   Time stamp of our file: 2026-10-22 19:57:46.000
+2026-12-17 10:01:12.246   Installing the file.
+2026-12-17 10:01:12.247   Successfully installed the file.
+2026-12-17 10:01:12.247   -- File entry --
+2026-12-17 10:01:12.247   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Text.Encoding.CodePages.dll
+2026-12-17 10:01:12.247   Time stamp of our file: 2026-10-22 20:08:00.000
+2026-12-17 10:01:12.247   Installing the file.
+2026-12-17 10:01:12.268   Successfully installed the file.
+2026-12-17 10:01:12.268   -- File entry --
+2026-12-17 10:01:12.268   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Text.Encoding.dll
+2026-12-17 10:01:12.268   Time stamp of our file: 2026-10-22 19:57:30.000
+2026-12-17 10:01:12.268   Installing the file.
+2026-12-17 10:01:12.268   Successfully installed the file.
+2026-12-17 10:01:12.268   -- File entry --
+2026-12-17 10:01:12.268   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Text.Encoding.Extensions.dll
+2026-12-17 10:01:12.268   Time stamp of our file: 2026-10-22 19:57:20.000
+2026-12-17 10:01:12.268   Installing the file.
+2026-12-17 10:01:12.274   Successfully installed the file.
+2026-12-17 10:01:12.274   -- File entry --
+2026-12-17 10:01:12.274   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Text.Encodings.Web.dll
+2026-12-17 10:01:12.274   Time stamp of our file: 2026-10-22 20:08:02.000
+2026-12-17 10:01:12.274   Installing the file.
+2026-12-17 10:01:12.278   Successfully installed the file.
+2026-12-17 10:01:12.278   -- File entry --
+2026-12-17 10:01:12.278   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Text.Json.dll
+2026-12-17 10:01:12.278   Time stamp of our file: 2026-10-22 20:08:06.000
+2026-12-17 10:01:12.278   Installing the file.
+2026-12-17 10:01:12.320   Successfully installed the file.
+2026-12-17 10:01:12.320   -- File entry --
+2026-12-17 10:01:12.320   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Text.RegularExpressions.dll
+2026-12-17 10:01:12.320   Time stamp of our file: 2026-10-22 20:08:10.000
+2026-12-17 10:01:12.320   Installing the file.
+2026-12-17 10:01:12.349   Successfully installed the file.
+2026-12-17 10:01:12.349   -- File entry --
+2026-12-17 10:01:12.349   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Threading.AccessControl.dll
+2026-12-17 10:01:12.349   Time stamp of our file: 2026-10-23 05:43:44.000
+2026-12-17 10:01:12.349   Installing the file.
+2026-12-17 10:01:12.353   Successfully installed the file.
+2026-12-17 10:01:12.353   -- File entry --
+2026-12-17 10:01:12.353   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Threading.Channels.dll
+2026-12-17 10:01:12.353   Time stamp of our file: 2026-10-22 20:08:14.000
+2026-12-17 10:01:12.353   Installing the file.
+2026-12-17 10:01:12.359   Successfully installed the file.
+2026-12-17 10:01:12.359   -- File entry --
+2026-12-17 10:01:12.359   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Threading.dll
+2026-12-17 10:01:12.359   Time stamp of our file: 2026-10-22 20:08:16.000
+2026-12-17 10:01:12.359   Installing the file.
+2026-12-17 10:01:12.361   Successfully installed the file.
+2026-12-17 10:01:12.361   -- File entry --
+2026-12-17 10:01:12.361   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Threading.Overlapped.dll
+2026-12-17 10:01:12.363   Time stamp of our file: 2026-10-22 19:57:20.000
+2026-12-17 10:01:12.363   Installing the file.
+2026-12-17 10:01:12.363   Successfully installed the file.
+2026-12-17 10:01:12.363   -- File entry --
+2026-12-17 10:01:12.363   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Threading.Tasks.Dataflow.dll
+2026-12-17 10:01:12.363   Time stamp of our file: 2026-10-22 20:08:20.000
+2026-12-17 10:01:12.363   Installing the file.
+2026-12-17 10:01:12.379   Successfully installed the file.
+2026-12-17 10:01:12.379   -- File entry --
+2026-12-17 10:01:12.379   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Threading.Tasks.dll
+2026-12-17 10:01:12.379   Time stamp of our file: 2026-10-22 19:57:32.000
+2026-12-17 10:01:12.379   Installing the file.
+2026-12-17 10:01:12.381   Successfully installed the file.
+2026-12-17 10:01:12.381   -- File entry --
+2026-12-17 10:01:12.381   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Threading.Tasks.Extensions.dll
+2026-12-17 10:01:12.381   Time stamp of our file: 2026-10-22 19:57:30.000
+2026-12-17 10:01:12.381   Installing the file.
+2026-12-17 10:01:12.381   Successfully installed the file.
+2026-12-17 10:01:12.381   -- File entry --
+2026-12-17 10:01:12.381   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Threading.Tasks.Parallel.dll
+2026-12-17 10:01:12.381   Time stamp of our file: 2026-10-22 20:08:24.000
+2026-12-17 10:01:12.381   Installing the file.
+2026-12-17 10:01:12.387   Successfully installed the file.
+2026-12-17 10:01:12.387   -- File entry --
+2026-12-17 10:01:12.387   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Threading.Thread.dll
+2026-12-17 10:01:12.387   Time stamp of our file: 2026-10-22 19:56:24.000
+2026-12-17 10:01:12.387   Installing the file.
+2026-12-17 10:01:12.389   Successfully installed the file.
+2026-12-17 10:01:12.389   -- File entry --
+2026-12-17 10:01:12.389   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Threading.ThreadPool.dll
+2026-12-17 10:01:12.389   Time stamp of our file: 2026-10-22 19:56:28.000
+2026-12-17 10:01:12.389   Installing the file.
+2026-12-17 10:01:12.391   Successfully installed the file.
+2026-12-17 10:01:12.391   -- File entry --
+2026-12-17 10:01:12.391   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Threading.Timer.dll
+2026-12-17 10:01:12.391   Time stamp of our file: 2026-10-22 19:57:32.000
+2026-12-17 10:01:12.391   Installing the file.
+2026-12-17 10:01:12.391   Successfully installed the file.
+2026-12-17 10:01:12.391   -- File entry --
+2026-12-17 10:01:12.391   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Transactions.dll
+2026-12-17 10:01:12.391   Time stamp of our file: 2026-10-22 19:57:42.000
+2026-12-17 10:01:12.391   Installing the file.
+2026-12-17 10:01:12.393   Successfully installed the file.
+2026-12-17 10:01:12.393   -- File entry --
+2026-12-17 10:01:12.393   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Transactions.Local.dll
+2026-12-17 10:01:12.393   Time stamp of our file: 2026-10-22 20:08:28.000
+2026-12-17 10:01:12.393   Installing the file.
+2026-12-17 10:01:12.410   Successfully installed the file.
+2026-12-17 10:01:12.410   -- File entry --
+2026-12-17 10:01:12.410   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.ValueTuple.dll
+2026-12-17 10:01:12.410   Time stamp of our file: 2026-10-22 19:57:30.000
+2026-12-17 10:01:12.410   Installing the file.
+2026-12-17 10:01:12.414   Successfully installed the file.
+2026-12-17 10:01:12.414   -- File entry --
+2026-12-17 10:01:12.414   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Web.dll
+2026-12-17 10:01:12.414   Time stamp of our file: 2026-10-22 19:57:38.000
+2026-12-17 10:01:12.414   Installing the file.
+2026-12-17 10:01:12.414   Successfully installed the file.
+2026-12-17 10:01:12.414   -- File entry --
+2026-12-17 10:01:12.414   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Web.HttpUtility.dll
+2026-12-17 10:01:12.414   Time stamp of our file: 2026-10-22 20:08:32.000
+2026-12-17 10:01:12.414   Installing the file.
+2026-12-17 10:01:12.417   Successfully installed the file.
+2026-12-17 10:01:12.417   -- File entry --
+2026-12-17 10:01:12.417   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Windows.Controls.Ribbon.dll
+2026-12-17 10:01:12.419   Time stamp of our file: 2026-10-23 05:44:06.000
+2026-12-17 10:01:12.419   Installing the file.
+2026-12-17 10:01:12.454   Successfully installed the file.
+2026-12-17 10:01:12.454   -- File entry --
+2026-12-17 10:01:12.454   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Windows.dll
+2026-12-17 10:01:12.454   Time stamp of our file: 2026-10-22 19:57:32.000
+2026-12-17 10:01:12.454   Installing the file.
+2026-12-17 10:01:12.454   Successfully installed the file.
+2026-12-17 10:01:12.454   -- File entry --
+2026-12-17 10:01:12.454   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Windows.Extensions.dll
+2026-12-17 10:01:12.454   Time stamp of our file: 2026-10-23 05:43:44.000
+2026-12-17 10:01:12.454   Installing the file.
+2026-12-17 10:01:12.458   Successfully installed the file.
+2026-12-17 10:01:12.458   -- File entry --
+2026-12-17 10:01:12.458   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Windows.Forms.Design.dll
+2026-12-17 10:01:12.458   Time stamp of our file: 2026-10-23 05:43:46.000
+2026-12-17 10:01:12.458   Installing the file.
+2026-12-17 10:01:12.579   Successfully installed the file.
+2026-12-17 10:01:12.579   -- File entry --
+2026-12-17 10:01:12.579   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Windows.Forms.Design.Editors.dll
+2026-12-17 10:01:12.579   Time stamp of our file: 2026-10-23 02:30:46.000
+2026-12-17 10:01:12.579   Installing the file.
+2026-12-17 10:01:12.581   Successfully installed the file.
+2026-12-17 10:01:12.581   -- File entry --
+2026-12-17 10:01:12.581   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Windows.Forms.dll
+2026-12-17 10:01:12.581   Time stamp of our file: 2026-10-23 05:43:52.000
+2026-12-17 10:01:12.581   Installing the file.
+2026-12-17 10:01:13.006   Successfully installed the file.
+2026-12-17 10:01:13.006   -- File entry --
+2026-12-17 10:01:13.006   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Windows.Forms.Primitives.dll
+2026-12-17 10:01:13.006   Time stamp of our file: 2026-10-23 05:43:48.000
+2026-12-17 10:01:13.006   Installing the file.
+2026-12-17 10:01:13.073   Successfully installed the file.
+2026-12-17 10:01:13.073   -- File entry --
+2026-12-17 10:01:13.073   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Windows.Input.Manipulations.dll
+2026-12-17 10:01:13.073   Time stamp of our file: 2026-10-23 05:44:06.000
+2026-12-17 10:01:13.073   Installing the file.
+2026-12-17 10:01:13.077   Successfully installed the file.
+2026-12-17 10:01:13.077   -- File entry --
+2026-12-17 10:01:13.077   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Windows.Presentation.dll
+2026-12-17 10:01:13.077   Time stamp of our file: 2026-10-23 05:44:06.000
+2026-12-17 10:01:13.077   Installing the file.
+2026-12-17 10:01:13.079   Successfully installed the file.
+2026-12-17 10:01:13.079   -- File entry --
+2026-12-17 10:01:13.079   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Xaml.dll
+2026-12-17 10:01:13.079   Time stamp of our file: 2026-10-23 05:44:08.000
+2026-12-17 10:01:13.079   Installing the file.
+2026-12-17 10:01:13.121   Successfully installed the file.
+2026-12-17 10:01:13.121   -- File entry --
+2026-12-17 10:01:13.121   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Xml.dll
+2026-12-17 10:01:13.121   Time stamp of our file: 2026-10-22 19:57:44.000
+2026-12-17 10:01:13.121   Installing the file.
+2026-12-17 10:01:13.121   Successfully installed the file.
+2026-12-17 10:01:13.121   -- File entry --
+2026-12-17 10:01:13.121   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Xml.Linq.dll
+2026-12-17 10:01:13.121   Time stamp of our file: 2026-10-22 19:57:46.000
+2026-12-17 10:01:13.121   Installing the file.
+2026-12-17 10:01:13.123   Successfully installed the file.
+2026-12-17 10:01:13.123   -- File entry --
+2026-12-17 10:01:13.123   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Xml.ReaderWriter.dll
+2026-12-17 10:01:13.123   Time stamp of our file: 2026-10-22 19:57:16.000
+2026-12-17 10:01:13.123   Installing the file.
+2026-12-17 10:01:13.123   Successfully installed the file.
+2026-12-17 10:01:13.125   -- File entry --
+2026-12-17 10:01:13.125   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Xml.Serialization.dll
+2026-12-17 10:01:13.125   Time stamp of our file: 2026-10-22 19:57:42.000
+2026-12-17 10:01:13.125   Installing the file.
+2026-12-17 10:01:13.125   Successfully installed the file.
+2026-12-17 10:01:13.125   -- File entry --
+2026-12-17 10:01:13.125   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Xml.XDocument.dll
+2026-12-17 10:01:13.125   Time stamp of our file: 2026-10-22 19:57:44.000
+2026-12-17 10:01:13.125   Installing the file.
+2026-12-17 10:01:13.125   Successfully installed the file.
+2026-12-17 10:01:13.125   -- File entry --
+2026-12-17 10:01:13.125   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Xml.XmlDocument.dll
+2026-12-17 10:01:13.125   Time stamp of our file: 2026-10-22 19:57:42.000
+2026-12-17 10:01:13.127   Installing the file.
+2026-12-17 10:01:13.127   Successfully installed the file.
+2026-12-17 10:01:13.127   -- File entry --
+2026-12-17 10:01:13.127   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Xml.XmlSerializer.dll
+2026-12-17 10:01:13.127   Time stamp of our file: 2026-10-22 19:57:20.000
+2026-12-17 10:01:13.127   Installing the file.
+2026-12-17 10:01:13.129   Successfully installed the file.
+2026-12-17 10:01:13.129   -- File entry --
+2026-12-17 10:01:13.129   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Xml.XPath.dll
+2026-12-17 10:01:13.129   Time stamp of our file: 2026-10-22 19:57:14.000
+2026-12-17 10:01:13.129   Installing the file.
+2026-12-17 10:01:13.129   Successfully installed the file.
+2026-12-17 10:01:13.129   -- File entry --
+2026-12-17 10:01:13.129   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\System.Xml.XPath.XDocument.dll
+2026-12-17 10:01:13.129   Time stamp of our file: 2026-10-22 20:08:34.000
+2026-12-17 10:01:13.129   Installing the file.
+2026-12-17 10:01:13.131   Successfully installed the file.
+2026-12-17 10:01:13.131   -- File entry --
+2026-12-17 10:01:13.131   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\UIAutomationClient.dll
+2026-12-17 10:01:13.131   Time stamp of our file: 2026-10-23 05:44:08.000
+2026-12-17 10:01:13.131   Installing the file.
+2026-12-17 10:01:13.143   Successfully installed the file.
+2026-12-17 10:01:13.143   -- File entry --
+2026-12-17 10:01:13.143   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\UIAutomationClientSideProviders.dll
+2026-12-17 10:01:13.143   Time stamp of our file: 2026-10-23 05:44:08.000
+2026-12-17 10:01:13.143   Installing the file.
+2026-12-17 10:01:13.168   Successfully installed the file.
+2026-12-17 10:01:13.168   -- File entry --
+2026-12-17 10:01:13.168   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\UIAutomationProvider.dll
+2026-12-17 10:01:13.169   Time stamp of our file: 2026-10-23 05:44:08.000
+2026-12-17 10:01:13.169   Installing the file.
+2026-12-17 10:01:13.170   Successfully installed the file.
+2026-12-17 10:01:13.170   -- File entry --
+2026-12-17 10:01:13.170   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\UIAutomationTypes.dll
+2026-12-17 10:01:13.171   Time stamp of our file: 2026-10-23 05:44:08.000
+2026-12-17 10:01:13.171   Installing the file.
+2026-12-17 10:01:13.176   Successfully installed the file.
+2026-12-17 10:01:13.176   -- File entry --
+2026-12-17 10:01:13.176   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\vcruntime140_cor3.dll
+2026-12-17 10:01:13.176   Time stamp of our file: 2026-09-23 06:27:56.000
+2026-12-17 10:01:13.178   Installing the file.
+2026-12-17 10:01:13.182   Successfully installed the file.
+2026-12-17 10:01:13.182   -- File entry --
+2026-12-17 10:01:13.182   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\WebView2Loader.dll
+2026-12-17 10:01:13.182   Time stamp of our file: 2024-11-10 08:57:38.000
+2026-12-17 10:01:13.182   Installing the file.
+2026-12-17 10:01:13.188   Successfully installed the file.
+2026-12-17 10:01:13.188   -- File entry --
+2026-12-17 10:01:13.188   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\WindowsBase.dll
+2026-12-17 10:01:13.188   Time stamp of our file: 2026-10-23 05:44:08.000
+2026-12-17 10:01:13.188   Installing the file.
+2026-12-17 10:01:13.246   Successfully installed the file.
+2026-12-17 10:01:13.246   -- File entry --
+2026-12-17 10:01:13.246   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\WindowsFormsIntegration.dll
+2026-12-17 10:01:13.246   Time stamp of our file: 2026-10-23 05:44:10.000
+2026-12-17 10:01:13.246   Installing the file.
+2026-12-17 10:01:13.251   Successfully installed the file.
+2026-12-17 10:01:13.251   -- File entry --
+2026-12-17 10:01:13.251   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wpfgfx_cor3.dll
+2026-12-17 10:01:13.251   Time stamp of our file: 2026-10-23 04:06:30.000
+2026-12-17 10:01:13.251   Installing the file.
+2026-12-17 10:01:13.303   Successfully installed the file.
+2026-12-17 10:01:13.303   -- File entry --
+2026-12-17 10:01:13.303   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\Microsoft.VisualBasic.Forms.resources.dll
+2026-12-17 10:01:13.303   Time stamp of our file: 2026-10-23 02:30:42.000
+2026-12-17 10:01:13.303   Installing the file.
+2026-12-17 10:01:13.303   Creating directory: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru
+2026-12-17 10:01:13.305   Successfully installed the file.
+2026-12-17 10:01:13.305   -- File entry --
+2026-12-17 10:01:13.305   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\PresentationCore.resources.dll
+2026-12-17 10:01:13.305   Time stamp of our file: 2026-10-23 04:06:28.000
+2026-12-17 10:01:13.305   Installing the file.
+2026-12-17 10:01:13.309   Successfully installed the file.
+2026-12-17 10:01:13.309   -- File entry --
+2026-12-17 10:01:13.309   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\PresentationFramework.resources.dll
+2026-12-17 10:01:13.309   Time stamp of our file: 2026-10-23 04:06:56.000
+2026-12-17 10:01:13.309   Installing the file.
+2026-12-17 10:01:13.317   Successfully installed the file.
+2026-12-17 10:01:13.317   -- File entry --
+2026-12-17 10:01:13.317   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\PresentationUI.resources.dll
+2026-12-17 10:01:13.317   Time stamp of our file: 2026-10-23 04:07:18.000
+2026-12-17 10:01:13.317   Installing the file.
+2026-12-17 10:01:13.317   Successfully installed the file.
+2026-12-17 10:01:13.317   -- File entry --
+2026-12-17 10:01:13.317   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\ReachFramework.resources.dll
+2026-12-17 10:01:13.317   Time stamp of our file: 2026-10-23 04:06:40.000
+2026-12-17 10:01:13.317   Installing the file.
+2026-12-17 10:01:13.319   Successfully installed the file.
+2026-12-17 10:01:13.319   -- File entry --
+2026-12-17 10:01:13.319   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\System.Windows.Controls.Ribbon.resources.dll
+2026-12-17 10:01:13.319   Time stamp of our file: 2026-10-23 04:07:52.000
+2026-12-17 10:01:13.319   Installing the file.
+2026-12-17 10:01:13.325   Successfully installed the file.
+2026-12-17 10:01:13.325   -- File entry --
+2026-12-17 10:01:13.325   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\System.Windows.Forms.Design.resources.dll
+2026-12-17 10:01:13.325   Time stamp of our file: 2026-10-23 02:30:44.000
+2026-12-17 10:01:13.325   Installing the file.
+2026-12-17 10:01:13.329   Successfully installed the file.
+2026-12-17 10:01:13.329   -- File entry --
+2026-12-17 10:01:13.329   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\System.Windows.Forms.Primitives.resources.dll
+2026-12-17 10:01:13.329   Time stamp of our file: 2026-10-23 02:29:54.000
+2026-12-17 10:01:13.329   Installing the file.
+2026-12-17 10:01:13.329   Successfully installed the file.
+2026-12-17 10:01:13.329   -- File entry --
+2026-12-17 10:01:13.329   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\System.Windows.Forms.resources.dll
+2026-12-17 10:01:13.329   Time stamp of our file: 2026-10-23 02:30:32.000
+2026-12-17 10:01:13.329   Installing the file.
+2026-12-17 10:01:13.343   Successfully installed the file.
+2026-12-17 10:01:13.343   -- File entry --
+2026-12-17 10:01:13.343   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\System.Windows.Input.Manipulations.resources.dll
+2026-12-17 10:01:13.343   Time stamp of our file: 2026-10-23 04:05:44.000
+2026-12-17 10:01:13.343   Installing the file.
+2026-12-17 10:01:13.349   Successfully installed the file.
+2026-12-17 10:01:13.349   -- File entry --
+2026-12-17 10:01:13.349   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\System.Xaml.resources.dll
+2026-12-17 10:01:13.349   Time stamp of our file: 2026-10-23 04:05:50.000
+2026-12-17 10:01:13.349   Installing the file.
+2026-12-17 10:01:13.357   Successfully installed the file.
+2026-12-17 10:01:13.357   -- File entry --
+2026-12-17 10:01:13.357   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\UIAutomationClient.resources.dll
+2026-12-17 10:01:13.357   Time stamp of our file: 2026-10-23 04:06:34.000
+2026-12-17 10:01:13.357   Installing the file.
+2026-12-17 10:01:13.358   Successfully installed the file.
+2026-12-17 10:01:13.358   -- File entry --
+2026-12-17 10:01:13.358   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\UIAutomationClientSideProviders.resources.dll
+2026-12-17 10:01:13.358   Time stamp of our file: 2026-10-23 04:06:38.000
+2026-12-17 10:01:13.358   Installing the file.
+2026-12-17 10:01:13.359   Successfully installed the file.
+2026-12-17 10:01:13.359   -- File entry --
+2026-12-17 10:01:13.359   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\UIAutomationProvider.resources.dll
+2026-12-17 10:01:13.359   Time stamp of our file: 2026-10-23 04:06:10.000
+2026-12-17 10:01:13.359   Installing the file.
+2026-12-17 10:01:13.361   Successfully installed the file.
+2026-12-17 10:01:13.361   -- File entry --
+2026-12-17 10:01:13.361   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\UIAutomationTypes.resources.dll
+2026-12-17 10:01:13.361   Time stamp of our file: 2026-10-23 04:06:08.000
+2026-12-17 10:01:13.361   Installing the file.
+2026-12-17 10:01:13.367   Successfully installed the file.
+2026-12-17 10:01:13.367   -- File entry --
+2026-12-17 10:01:13.367   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\WindowsBase.resources.dll
+2026-12-17 10:01:13.367   Time stamp of our file: 2026-10-23 04:06:04.000
+2026-12-17 10:01:13.367   Installing the file.
+2026-12-17 10:01:13.369   Successfully installed the file.
+2026-12-17 10:01:13.369   -- File entry --
+2026-12-17 10:01:13.369   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\ru\WindowsFormsIntegration.resources.dll
+2026-12-17 10:01:13.369   Time stamp of our file: 2026-10-23 04:07:00.000
+2026-12-17 10:01:13.369   Installing the file.
+2026-12-17 10:01:13.369   Successfully installed the file.
+2026-12-17 10:01:13.369   -- File entry --
+2026-12-17 10:01:13.371   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\runtimes\win-x64\native\WebView2Loader.dll
+2026-12-17 10:01:13.371   Time stamp of our file: 2024-11-10 08:57:38.000
+2026-12-17 10:01:13.371   Installing the file.
+2026-12-17 10:01:13.371   Creating directory: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\runtimes
+2026-12-17 10:01:13.371   Creating directory: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\runtimes\win-x64
+2026-12-17 10:01:13.371   Creating directory: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\runtimes\win-x64\native
+2026-12-17 10:01:13.373   Successfully installed the file.
+2026-12-17 10:01:13.373   -- File entry --
+2026-12-17 10:01:13.373   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\page.html
+2026-12-17 10:01:13.373   Time stamp of our file: 2026-12-17 09:59:18.000
+2026-12-17 10:01:13.373   Installing the file.
+2026-12-17 10:01:13.373   Creating directory: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot
+2026-12-17 10:01:13.374   Successfully installed the file.
+2026-12-17 10:01:13.374   -- File entry --
+2026-12-17 10:01:13.374   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\app.bundle.js
+2026-12-17 10:01:13.374   Time stamp of our file: 2026-12-17 09:59:46.000
+2026-12-17 10:01:13.374   Installing the file.
+2026-12-17 10:01:13.374   Creating directory: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib
+2026-12-17 10:01:13.401   Successfully installed the file.
+2026-12-17 10:01:13.401   -- File entry --
+2026-12-17 10:01:13.401   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\app.css
+2026-12-17 10:01:13.401   Time stamp of our file: 2026-12-17 09:59:18.000
+2026-12-17 10:01:13.401   Installing the file.
+2026-12-17 10:01:13.402   Successfully installed the file.
+2026-12-17 10:01:13.402   -- File entry --
+2026-12-17 10:01:13.402   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\github-markdown-dark.css
+2026-12-17 10:01:13.402   Time stamp of our file: 2026-12-17 09:59:38.000
+2026-12-17 10:01:13.402   Installing the file.
+2026-12-17 10:01:13.403   Successfully installed the file.
+2026-12-17 10:01:13.403   -- File entry --
+2026-12-17 10:01:13.403   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\github-markdown-light.css
+2026-12-17 10:01:13.403   Time stamp of our file: 2026-12-17 09:59:38.000
+2026-12-17 10:01:13.403   Installing the file.
+2026-12-17 10:01:13.406   Successfully installed the file.
+2026-12-17 10:01:13.406   -- File entry --
+2026-12-17 10:01:13.406   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\hljs-github-dark.css
+2026-12-17 10:01:13.406   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.406   Installing the file.
+2026-12-17 10:01:13.406   Successfully installed the file.
+2026-12-17 10:01:13.406   -- File entry --
+2026-12-17 10:01:13.406   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\hljs-github.css
+2026-12-17 10:01:13.406   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.406   Installing the file.
+2026-12-17 10:01:13.408   Successfully installed the file.
+2026-12-17 10:01:13.408   -- File entry --
+2026-12-17 10:01:13.408   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\katex.min.css
+2026-12-17 10:01:13.408   Time stamp of our file: 2026-12-17 09:59:38.000
+2026-12-17 10:01:13.408   Installing the file.
+2026-12-17 10:01:13.408   Creating directory: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex
+2026-12-17 10:01:13.408   Successfully installed the file.
+2026-12-17 10:01:13.408   -- File entry --
+2026-12-17 10:01:13.408   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_AMS-Regular.woff2
+2026-12-17 10:01:13.410   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.410   Installing the file.
+2026-12-17 10:01:13.410   Creating directory: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts
+2026-12-17 10:01:13.412   Successfully installed the file.
+2026-12-17 10:01:13.412   -- File entry --
+2026-12-17 10:01:13.412   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Caligraphic-Bold.woff2
+2026-12-17 10:01:13.412   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.412   Installing the file.
+2026-12-17 10:01:13.412   Successfully installed the file.
+2026-12-17 10:01:13.412   -- File entry --
+2026-12-17 10:01:13.412   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Caligraphic-Regular.woff2
+2026-12-17 10:01:13.412   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.412   Installing the file.
+2026-12-17 10:01:13.416   Successfully installed the file.
+2026-12-17 10:01:13.416   -- File entry --
+2026-12-17 10:01:13.416   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Fraktur-Bold.woff2
+2026-12-17 10:01:13.416   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.416   Installing the file.
+2026-12-17 10:01:13.418   Successfully installed the file.
+2026-12-17 10:01:13.418   -- File entry --
+2026-12-17 10:01:13.418   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Fraktur-Regular.woff2
+2026-12-17 10:01:13.418   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.418   Installing the file.
+2026-12-17 10:01:13.422   Successfully installed the file.
+2026-12-17 10:01:13.422   -- File entry --
+2026-12-17 10:01:13.422   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Main-Bold.woff2
+2026-12-17 10:01:13.422   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.422   Installing the file.
+2026-12-17 10:01:13.428   Successfully installed the file.
+2026-12-17 10:01:13.428   -- File entry --
+2026-12-17 10:01:13.428   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Main-BoldItalic.woff2
+2026-12-17 10:01:13.428   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.428   Installing the file.
+2026-12-17 10:01:13.432   Successfully installed the file.
+2026-12-17 10:01:13.432   -- File entry --
+2026-12-17 10:01:13.432   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Main-Italic.woff2
+2026-12-17 10:01:13.432   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.432   Installing the file.
+2026-12-17 10:01:13.434   Successfully installed the file.
+2026-12-17 10:01:13.434   -- File entry --
+2026-12-17 10:01:13.434   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Main-Regular.woff2
+2026-12-17 10:01:13.434   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.434   Installing the file.
+2026-12-17 10:01:13.434   Successfully installed the file.
+2026-12-17 10:01:13.434   -- File entry --
+2026-12-17 10:01:13.434   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Math-BoldItalic.woff2
+2026-12-17 10:01:13.434   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.434   Installing the file.
+2026-12-17 10:01:13.436   Successfully installed the file.
+2026-12-17 10:01:13.436   -- File entry --
+2026-12-17 10:01:13.436   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Math-Italic.woff2
+2026-12-17 10:01:13.436   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.436   Installing the file.
+2026-12-17 10:01:13.436   Successfully installed the file.
+2026-12-17 10:01:13.437   -- File entry --
+2026-12-17 10:01:13.437   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_SansSerif-Bold.woff2
+2026-12-17 10:01:13.437   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.437   Installing the file.
+2026-12-17 10:01:13.437   Successfully installed the file.
+2026-12-17 10:01:13.437   -- File entry --
+2026-12-17 10:01:13.437   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_SansSerif-Italic.woff2
+2026-12-17 10:01:13.437   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.437   Installing the file.
+2026-12-17 10:01:13.439   Successfully installed the file.
+2026-12-17 10:01:13.439   -- File entry --
+2026-12-17 10:01:13.439   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_SansSerif-Regular.woff2
+2026-12-17 10:01:13.439   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.439   Installing the file.
+2026-12-17 10:01:13.439   Successfully installed the file.
+2026-12-17 10:01:13.439   -- File entry --
+2026-12-17 10:01:13.439   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Script-Regular.woff2
+2026-12-17 10:01:13.439   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.439   Installing the file.
+2026-12-17 10:01:13.439   Successfully installed the file.
+2026-12-17 10:01:13.439   -- File entry --
+2026-12-17 10:01:13.439   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Size1-Regular.woff2
+2026-12-17 10:01:13.441   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.441   Installing the file.
+2026-12-17 10:01:13.441   Successfully installed the file.
+2026-12-17 10:01:13.441   -- File entry --
+2026-12-17 10:01:13.441   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Size2-Regular.woff2
+2026-12-17 10:01:13.441   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.441   Installing the file.
+2026-12-17 10:01:13.447   Successfully installed the file.
+2026-12-17 10:01:13.447   -- File entry --
+2026-12-17 10:01:13.447   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Size3-Regular.woff2
+2026-12-17 10:01:13.447   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.447   Installing the file.
+2026-12-17 10:01:13.449   Successfully installed the file.
+2026-12-17 10:01:13.449   -- File entry --
+2026-12-17 10:01:13.449   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Size4-Regular.woff2
+2026-12-17 10:01:13.449   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.449   Installing the file.
+2026-12-17 10:01:13.449   Successfully installed the file.
+2026-12-17 10:01:13.449   -- File entry --
+2026-12-17 10:01:13.449   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\katex\fonts\KaTeX_Typewriter-Regular.woff2
+2026-12-17 10:01:13.449   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.449   Installing the file.
+2026-12-17 10:01:13.451   Successfully installed the file.
+2026-12-17 10:01:13.451   -- File entry --
+2026-12-17 10:01:13.451   Dest filename: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\mermaid\mermaid.min.js
+2026-12-17 10:01:13.451   Time stamp of our file: 2026-12-17 09:59:40.000
+2026-12-17 10:01:13.451   Installing the file.
+2026-12-17 10:01:13.451   Creating directory: C:\Users\runneradmin\AppData\Local\Programs\MD Viewer\wwwroot\lib\mermaid
+2026-12-17 10:01:13.518   Successfully installed the file.
+2026-12-17 10:01:13.518   -- Icon entry --
+2026-12-17 10:01:13.518   Dest filename: C:\Users\runneradmin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\MD Viewer.lnk
+2026-12-17 10:01:13.518   Creating the icon.
+2026-12-17 10:01:13.884   Successfully created the icon.
+2026-12-17 10:01:13.889   -- Registry entry --
+2026-12-17 10:01:13.889   Key: HKEY_CURRENT_USER\Software\Classes\Applications\MDViewer.exe
+2026-12-17 10:01:13.889   Value name: FriendlyAppName
+2026-12-17 10:01:13.889   Creating or opening the key.
+2026-12-17 10:01:13.889   Creating or setting the value.
+2026-12-17 10:01:13.889   Successfully created or set the value.
+2026-12-17 10:01:13.889   -- Registry entry --
+2026-12-17 10:01:13.889   Key: HKEY_CURRENT_USER\Software\Classes\Applications\MDViewer.exe\shell\open\command
+2026-12-17 10:01:13.889   Creating or opening the key.
+2026-12-17 10:01:13.889   Creating or setting the value.
+2026-12-17 10:01:13.889   Successfully created or set the value.
+2026-12-17 10:01:13.889   -- Registry entry --
+2026-12-17 10:01:13.889   Key: HKEY_CURRENT_USER\Software\Classes\Applications\MDViewer.exe\SupportedTypes
+2026-12-17 10:01:13.889   Value name: .md
+2026-12-17 10:01:13.889   Creating or opening the key.
+2026-12-17 10:01:13.889   Creating or setting the value.
+2026-12-17 10:01:13.889   Successfully created or set the value.
+2026-12-17 10:01:13.889   -- Registry entry --
+2026-12-17 10:01:13.889   Key: HKEY_CURRENT_USER\Software\Classes\Applications\MDViewer.exe\SupportedTypes
+2026-12-17 10:01:13.889   Value name: .markdown
+2026-12-17 10:01:13.889   Creating or opening the key.
+2026-12-17 10:01:13.889   Creating or setting the value.
+2026-12-17 10:01:13.889   Successfully created or set the value.
+2026-12-17 10:01:13.889   -- Registry entry --
+2026-12-17 10:01:13.889   Key: HKEY_CURRENT_USER\Software\Classes\MDViewer.Markdown
+2026-12-17 10:01:13.889   Creating or opening the key.
+2026-12-17 10:01:13.889   Creating or setting the value.
+2026-12-17 10:01:13.889   Successfully created or set the value.
+2026-12-17 10:01:13.889   -- Registry entry --
+2026-12-17 10:01:13.889   Key: HKEY_CURRENT_USER\Software\Classes\MDViewer.Markdown\DefaultIcon
+2026-12-17 10:01:13.889   Creating or opening the key.
+2026-12-17 10:01:13.889   Creating or setting the value.
+2026-12-17 10:01:13.889   Successfully created or set the value.
+2026-12-17 10:01:13.889   -- Registry entry --
+2026-12-17 10:01:13.889   Key: HKEY_CURRENT_USER\Software\Classes\MDViewer.Markdown\shell\open\command
+2026-12-17 10:01:13.889   Creating or opening the key.
+2026-12-17 10:01:13.889   Creating or setting the value.
+2026-12-17 10:01:13.889   Successfully created or set the value.
+2026-12-17 10:01:13.889   -- Registry entry --
+2026-12-17 10:01:13.889   Key: HKEY_CURRENT_USER\Software\Classes\.md\OpenWithProgids
+2026-12-17 10:01:13.890   Value name: MDViewer.Markdown
+2026-12-17 10:01:13.890   Creating or opening the key.
+2026-12-17 10:01:13.890   Creating or setting the value.
+2026-12-17 10:01:13.890   Successfully created or set the value.
+2026-12-17 10:01:13.890   -- Registry entry --
+2026-12-17 10:01:13.890   Key: HKEY_CURRENT_USER\Software\Classes\.markdown\OpenWithProgids
+2026-12-17 10:01:13.890   Value name: MDViewer.Markdown
+2026-12-17 10:01:13.890   Creating or opening the key.
+2026-12-17 10:01:13.890   Creating or setting the value.
+2026-12-17 10:01:13.890   Successfully created or set the value.
+2026-12-17 10:01:13.890   -- Registry entry --
+2026-12-17 10:01:13.890   Key: HKEY_CURRENT_USER\Software\Classes\.md
+2026-12-17 10:01:13.890   Creating or opening the key.
+2026-12-17 10:01:13.890   Creating or setting the value.
+2026-12-17 10:01:13.890   Successfully created or set the value.
+2026-12-17 10:01:13.890   -- Registry entry --
+2026-12-17 10:01:13.890   Key: HKEY_CURRENT_USER\Software\Classes\.markdown
+2026-12-17 10:01:13.890   Creating or opening the key.
+2026-12-17 10:01:13.890   Creating or setting the value.
+2026-12-17 10:01:13.890   Successfully created or set the value.
+2026-12-17 10:01:13.891   Saving uninstall information.
+2026-12-17 10:01:13.891   Creating new uninstall key: HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Uninstall\{6B0F8E7C-3D52-4C31-9E7A-8A4B1F2D6C01}_is1
+2026-12-17 10:01:13.891   Writing uninstall key values.
+2026-12-17 10:01:13.891   Detected previous administrative 64-bit install? No
+2026-12-17 10:01:13.891   Detected previous administrative 32-bit install? No
+2026-12-17 10:01:13.911   Installation process succeeded.
+2026-12-17 10:01:13.913   Need to restart Windows? No
+2026-12-17 10:01:13.915   Deinitializing Setup.
+2026-12-17 10:01:13.921   Log closed.
